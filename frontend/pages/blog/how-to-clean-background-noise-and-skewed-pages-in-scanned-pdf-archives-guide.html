@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>PDFjin | How to clean background noise and skewed pages in scanned PDF archives</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../css/style.css">
+    <link rel="stylesheet" href="../../css/tool-page.css">
+    <link rel="stylesheet" href="../../css/blog.css">
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-G4FR9CKVZ0"></script>
+    <script>
+        (function () {
+            const targetApi = "https://pdfjin-api-97530578628.us-central1.run.app";
+            window.PDFJIN_API_URL = targetApi;
+            try {
+                const config = JSON.parse(localStorage.getItem('adminApiConfig') || '{}');
+                if (config.apiUrl && (config.apiUrl.includes('97530578628') || config.apiUrl.includes('asia-southeast1'))) {
+                    config.apiUrl = targetApi;
+                    localStorage.setItem('adminApiConfig', JSON.stringify(config));
+                }
+            } catch(e) {}
+            const logged = localStorage.getItem('isLoggedIn') === 'true' || sessionStorage.getItem('isLoggedIn') === 'true';
+            if (logged) {
+                document.documentElement.classList.add('is-logged-in');
+                window.isUserLoggedIn = true;
+            }
+        })();
+    </script>
+    <link rel="canonical" href="https://pdfjin.com/pages/blog/how-to-clean-background-noise-and-skewed-pages-in-scanned-pdf-archives-guide.html" />
+    <meta name="description" content="Learn all about How to clean background noise and skewed pages in scanned PDF archives. A comprehensive guide by PDFjin." />
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="How to clean background noise and skewed pages in scanned PDF archives | PDFjin" />
+    <meta property="og:description" content="Learn all about How to clean background noise and skewed pages in scanned PDF archives. A comprehensive guide by PDFjin." />
+    <meta property="og:image" content="https://pdfjin.com/assets/blog/hero/hero_how-to-clean-background-noise-and-skewed-pages-in-scanned-pdf-archives-guide.png" />
+    <meta property="og:url" content="https://pdfjin.com/pages/blog/how-to-clean-background-noise-and-skewed-pages-in-scanned-pdf-archives-guide.html" />
+    <meta property="og:site_name" content="PDFjin" />
+    
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="How to clean background noise and skewed pages in scanned PDF archives | PDFjin" />
+    <meta name="twitter:description" content="Learn all about How to clean background noise and skewed pages in scanned PDF archives. A comprehensive guide by PDFjin." />
+    <meta name="twitter:image" content="https://pdfjin.com/assets/blog/hero/hero_how-to-clean-background-noise-and-skewed-pages-in-scanned-pdf-archives-guide.png" />
+
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "How to clean background noise and skewed pages in scanned PDF archives",
+  "description": "Learn how to convert Excel to PDF while keeping perfect formatting and margins online for free. Turn XLS/XLSX spreadsheets into print-ready PDF sheets easy.",
+  "image": "https://pdfjin.com/assets/blog/hero/hero_how-to-clean-background-noise-and-skewed-pages-in-scanned-pdf-archives-guide.png",
+  "datePublished": "2026-10-10",
+  "author": {
+    "@type": "Organization",
+    "name": "PDFjin Content Team"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "PDFjin",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://pdfjin.com/assets/logo.png"
+    }
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://pdfjin.com/pages/blog/how-to-clean-background-noise-and-skewed-pages-in-scanned-pdf-archives-guide.html"
+  }
+}
+  </script>
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18124600701"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'AW-18124600701');
+    </script>
+
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4117768235037658" crossorigin="anonymous"></script>
+</head>
+
+<body class="blog-pos-page">
+
+    <!-- NAVIGATION -->
+    <nav class="navbar scrolled" role="navigation" aria-label="Main navigation">
+        <a href="/" class="nav-logo" aria-label="PDFjin Home">
+            <div class="logo-icon" aria-hidden="true">&#128196;</div>
+            PDF<span>jin</span>
+        </a>
+
+        <ul class="nav-links" id="navMenu">
+            <li><a href="/#services">Tools</a></li>
+            <li><a href="../blog.html">Blog</a></li>
+            <li><a href="../../index.html#how-it-works">How It Works</a></li>
+            <li><a href="/#features">Features</a></li>
+            <li><a href="/#pricing">Pricing</a></li>
+            <li><a href="../api-docs.html">API Docs</a></li>
+            <li class="guest-only"><a href="../auth.html">Sign In</a></li>
+            <li class="user-only">
+                <div class="nav-user-wrapper">
+                    <a href="../dashboard.html" class="user-profile-btn" title="Go to Dashboard">
+                        <span class="user-bubble" id="navUserBubble">U</span>
+                        <span class="user-status-dot"></span>
+                    </a>
+                    <a href="#" class="logout-link-simple" id="navLogout">Logout</a>
+                </div>
+            </li>
+            <li><a href="/#services" class="nav-cta" id="mainCTA">Get Started Free &rarr;</a></li>
+        </ul>
+
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+
+    <main class="blog-pos-wrapper">
+        <header class="blog-pos-header">
+            <span class="category-badge">Tutorial</span>
+            <h1>How to clean background noise and skewed pages in scanned PDF archives</h1>
+            <div class="blog-pos-meta">
+                <span>By PDFjin Content Team</span>
+                <span class="meta-divider">&bull;</span>
+                <span>Oct 10, 2026</span>
+                <span class="meta-divider">&bull;</span>
+                <span>6 min read</span>
+            </div>
+        
+            <div class="post-action-bar">
+                <span class="share-label">Share:</span>
+                <a href="#" class="action-icon-link facebook" aria-label="Share on Facebook" onclick="window.open('https://www.facebook.com/sharer/sharer.php?u=' + encodeURIComponent(window.location.href), '_blank'); return false;">
+                    <svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+                </a>
+                <a href="#" class="action-icon-link twitter" aria-label="Share on X" onclick="window.open('https://twitter.com/intent/tweet?url=' + encodeURIComponent(window.location.href) + '&text=' + encodeURIComponent(document.title), '_blank'); return false;">
+                    <svg viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"></path></svg>
+                </a>
+                <a href="#" class="action-icon-link linkedin" aria-label="Share on LinkedIn" onclick="window.open('https://www.linkedin.com/sharing/share-offsite/?url=' + encodeURIComponent(window.location.href), '_blank'); return false;">
+                    <svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                </a>
+                <a href="#" class="action-icon-link whatsapp" aria-label="Share on WhatsApp" onclick="window.open('https://api.whatsapp.com/send?text=' + encodeURIComponent(document.title + ' ' + window.location.href), '_blank'); return false;">
+                    <svg viewBox="0 0 24 24"><path d="M20.52 3.449A11.91 11.91 0 0 0 12 .002a11.96 11.96 0 0 0-10.22 17.84L.27 24l6.3-1.654A11.91 11.91 0 0 0 12 23.948a11.96 11.96 0 0 0 11.99-12c.002-3.197-1.24-6.205-3.47-8.499zM12 21.94c-2.58 0-5.11-1.04-6.95-2.88l-4.42 1.16 1.18-4.3C.44 14.12-.03 12.08.03 9.97.13 4.54 4.63.15 10.06.02a12.03 12.03 0 0 1 3.52 23.9z"></path><path d="M16.81 14.61c-.39-.2-2.31-1.14-2.67-1.27-.36-.13-.62-.2-.88.2-.26.39-1.01 1.27-1.24 1.53-.23.26-.47.3-.86.1-.39-.2-1.65-.61-3.14-1.95-1.16-1.04-1.94-2.33-2.17-2.73-.23-.39-.02-.6.18-.8.19-.19.39-.46.59-.69.19-.23.26-.39.39-.65.13-.26.06-.5-.03-.7-.1-.2-.88-2.12-1.21-2.9-.32-.76-.64-.66-.88-.67-.23-.01-.5-.01-.76-.01-.26 0-.69.1-1.05.49-.36.39-1.37 1.34-1.37 3.27 0 1.93 1.41 3.8 1.6 4.06.2.26 2.76 4.22 6.69 5.92.94.41 1.67.65 2.24.83.94.3 1.79.26 2.47.16.76-.11 2.31-.95 2.64-1.86.33-.91.33-1.69.23-1.86-.1-.17-.36-.27-.75-.47z"></path></svg>
+                </a>
+                <a href="#" class="action-icon-link instagram" aria-label="Copy link for Instagram" onclick="copyBlogLink(); return false;">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                </a>
+                <a href="#" class="action-icon-link tiktok" aria-label="Copy link for TikTok" onclick="copyBlogLink(); return false;">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 0h1.98c.144.715.54 1.617 1.235 2.512C12.895 3.389 13.797 4 15 4v2c-1.753 0-3.07-.814-4-1.829V11a5 5 0 1 1-5-5v2a3 3 0 1 0 3 3V0Z"></path></svg>
+                </a>
+            </div>
+        </header>
+
+        <div class="blog-pos-hero-image">
+            <img src="/assets/blog/hero/hero_how-to-clean-background-noise-and-skewed-pages-in-scanned-pdf-archives-guide.png" alt="Excel to PDF Illustration">
+        </div>
+
+        <section class="blog-pos-content">
+<h2>Eliminating Scanned PDF Imperfections</h2>
+<p>Cleaning background noise and correcting skewed pages in scanned PDF archives involves addressing common image imperfections through specific digital processing techniques. The objective is to enhance readability, reduce file size, and improve the accuracy of subsequent operations like Optical Character Recognition (OCR).</p>
+
+<h2>Understanding Common Scan Issues</h2>
+<h3>Background Noise Sources</h3>
+<p>Background noise manifests as a subtle gray tint, specks, or faint marks across a scanned page. This often stems from environmental factors or scanner limitations during the digitization process.</p>
+<ul>
+    <li><strong>Poor Illumination:</strong> Inadequate lighting during scanning can lead to shadows or uneven background tones.</li>
+    <li><strong>Dirty Scanner Platen:</strong> Dust, smudges, or debris on the scanner glass are directly captured as noise.</li>
+    <li><strong>Original Document Condition:</strong> Aged paper, faint watermarks, or bleed-through from double-sided documents contribute significantly.</li>
+    <li><strong>Incorrect Scanner Settings:</strong> Scanning in color or grayscale when black and white is sufficient can introduce more background data.</li>
+</ul>
+
+<h3>Page Skew Causes</h3>
+<p>A skewed page appears tilted or rotated, failing to align perfectly with the document's edges. This impacts professional appearance and can hinder text selection or OCR.</p>
+<ul>
+    <li><strong>Misaligned Document Placement:</strong> Not positioning the document squarely on the scanner bed.</li>
+    <li><strong>Automatic Document Feeder ADF Errors:</strong> Paper jams, worn rollers, or slight misfeeds can cause pages to enter the scanner at an angle.</li>
+    <li><strong>Document Imperfections:</strong> Creased or curled pages may not lie flat, leading to an uneven scan.</li>
+</ul>
+
+<h2>Cleaning Background Noise Digital Methods</h2>
+<p>Post-scan processing is crucial for removing unwanted background elements and enhancing text clarity.</p>
+<h3>Automated Despeckle and White Background</h3>
+<p>Many PDF editing suites offer automated features to remove isolated noise pixels (despeckle) and flatten the background to pure white. This is often the first step in cleanup.</p>
+<ul>
+    <li><strong>Process:</strong> Select the "Clean Scanned Pages" or "Remove Background" option within your PDF software. The software analyzes pixel intensity, differentiating foreground text from background noise and artifacts.</li>
+    <li><strong>Result:</strong> A crisp, white background that makes text stand out and significantly reduces file size.</li>
+</ul>
+
+<h3>Manual Contrast Adjustment</h3>
+<p>For more granular control, manual adjustments to contrast and brightness can refine the appearance of text and background.</p>
+<ul>
+    <li><strong>Process:</strong> Convert the PDF pages to images (e.g., JPG, TIFF) or use software with image editing capabilities directly within the PDF. Increase contrast to darken text and brighten the background. Adjust brightness carefully to avoid washing out content.</li>
+    <li><strong>Benefit:</strong> Fine-tunes the visual balance, especially useful for documents with varying text densities or faint markings.</li>
+</ul>
+
+<h3>Thresholding for Monochrome Documents</h3>
+<p>For documents that primarily contain black text on a white background, converting to a monochrome (1-bit) image via thresholding is highly effective.</p>
+<ul>
+    <li><strong>Process:</strong> Apply a binary threshold. Pixels above a certain intensity become white, and those below become black. This eliminates all shades of gray.</li>
+    <li><strong>Caveat:</strong> Only suitable for documents without images or intricate graphics that require grayscale. Can be done through tools like ImageMagick or within advanced PDF editors.</li>
+</ul>
+
+<h2>Correcting Skewed Pages</h2>
+<p>Straightening misaligned pages is essential for readability and uniform presentation.</p>
+<h3>Automatic Deskewing Algorithms</h3>
+<p>Most modern PDF and document management software includes sophisticated deskewing algorithms that automatically detect and correct rotational errors.</p>
+<ul>
+    <li><strong>Process:</strong> The software analyzes text lines or page boundaries to determine the tilt angle and then rotates the image back to a horizontal alignment. This feature is often part of a general "Optimize Scanned PDF" function.</li>
+    <li><strong>Efficiency:</strong> Highly effective for slight to moderate skew angles, saving considerable manual effort.</li>
+</ul>
+
+<h3>Manual Page Rotation</h3>
+<p>When automatic deskewing struggles with extreme angles or complex layouts, manual rotation provides precise control.</p>
+<ul>
+    <li><strong>Process:</strong> Use your PDF editor's page management tools. Select the page(s) and apply a specific rotation (e.g., 90 degrees clockwise, 1 degree counter-clockwise). Visual inspection is key here. For quickly rotating entire pages or specific angles, you can use online tools like <a href="https://pdfjin.com/pages/rotate-pdf.html" style="text-decoration: underline;">Rotate Pdf</a>.</li>
+    <li><strong>Precision:</strong> Allows for exact alignment, especially useful for correcting pages that are completely upside down or rotated sideways.</li>
+</ul>
+
+<h2>Choosing the Right Cleanup Tool</h2>
+<p>Various tools offer different capabilities for cleaning scanned PDFs.</p>
+<table>
+    <thead>
+        <tr>
+            <td><strong>Tool Category</strong></td>
+            <td><strong>Common Features</strong></td>
+            <td><strong>Ideal Use Case</strong></td>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td><strong>Desktop PDF Editors</strong> (e.g., Adobe Acrobat Pro, Foxit PhantomPDF)</td>
+            <td>Despeckle, deskew, background removal, contrast, OCR integration.</td>
+            <td>Frequent, high-volume, and complex cleanup tasks.</td>
+        </tr>
+        <tr>
+            <td><strong>Online PDF Services</strong> (e.g., PDFjin, Smallpdf)</td>
+            <td>Basic deskew, rotate, sometimes background cleanup, compression.</td>
+            <td>Quick, one-off tasks without software installation.</td>
+        </tr>
+        <tr>
+            <td><strong>Image Editing Software</strong> (e.g., GIMP, Photoshop)</td>
+            <td>Advanced despeckle, contrast, thresholding, noise reduction.</td>
+            <td>Granular control over specific image imperfections.</td>
+        </tr>
+        <tr>
+            <td><strong>Command-Line Tools</strong> (e.g., ImageMagick, unpaper)</td>
+            <td>Scriptable cleanup, deskew, binarization.</td>
+            <td>Batch processing, automation, specific technical requirements.</td>
+        </tr>
+    </tbody>
+</table>
+
+<h2>Beyond Cleanup OCR Benefits</h2>
+<p>Cleaned PDFs are not only more aesthetically pleasing but also significantly improve the performance and accuracy of Optical Character Recognition (OCR) engines. Reducing background noise and correcting skew ensures that text is presented clearly, allowing OCR software to reliably convert image-based text into searchable and editable data. For efficient text extraction and conversion, consider utilizing a dedicated <a href="https://pdfjin.com/pages/ocr-pdf.html" style="text-decoration: underline;">OCR Pdf</a> solution after cleanup.</p>
+
+<h2>Streamline Your PDF Cleanup</h2>
+<p>For efficient and quick cleanup of your scanned PDF archives, consider using PDFjin's suite of online tools to handle common issues like rotation and image optimization without needing complex software installations.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="related-posts-container" style="margin-top: 40px; padding-top: 20px; border-top: 1px solid #eaeaea;">
+    <h3>Related Articles</h3>
+    <ul style="list-style: none; padding: 0; line-height: 1.8;">
+        <li style="margin-bottom: 10px;">&rarr; <a href="how-to-organize-and-merge-clinical-trial-pdf-dossiers-for-regulatory-submission-guide.html" style="color: var(--primary); font-weight: 500; text-decoration: none;">How to organize and merge clinical trial PDF dossiers for regulatory submission</a></li>
+        <li style="margin-bottom: 10px;">&rarr; <a href="how-to-translate-multi-column-legal-briefs-with-ai-without-ruining-column-layout-guide.html" style="color: var(--primary); font-weight: 500; text-decoration: none;">How to translate multi-column legal briefs with AI without ruining column layout</a></li>
+        <li style="margin-bottom: 10px;">&rarr; <a href="the-algorithm-that-shrinks-gigabytes-a-technical-deep-dive-into-lossless-pdf-compression-guide.html" style="color: var(--primary); font-weight: 500; text-decoration: none;">The Algorithm That Shrinks Gigabytes A Technical Deep Dive into Lossless PDF Compression</a></li>
+        <li style="margin-bottom: 10px;">&rarr; <a href="how-to-convert-scanned-receipts-to-quickbooks-and-xero-compatible-formats-guide.html" style="color: var(--primary); font-weight: 500; text-decoration: none;">How to convert scanned receipts to QuickBooks and Xero compatible formats</a></li>
+        <li style="margin-bottom: 10px;">&rarr; <a href="how-to-safely-compress-pdf-files-for-email-without-losing-quality-guide.html" style="color: var(--primary); font-weight: 500; text-decoration: none;">How to safely compress PDF files for email without losing quality</a></li>
+        <li style="margin-bottom: 10px;">&rarr; <a href="how-to-find-hidden-terms-in-a-contract-pdf-before-signing-guide.html" style="color: var(--primary); font-weight: 500; text-decoration: none;">How to find hidden terms in a contract PDF before signing</a></li>
+        <li style="margin-bottom: 10px;">&rarr; <a href="excel-to-pdf-guide.html" style="color: var(--primary); font-weight: 500; text-decoration: none;">How to Convert Excel to PDF While Keeping Perfect Formatting</a></li>
+        <li style="margin-bottom: 10px;">&rarr; <a href="how-to-split-a-large-pdf-into-multiple-smaller-files-securely-guide.html" style="color: var(--primary); font-weight: 500; text-decoration: none;">How to split a large PDF into multiple smaller files securely</a></li>
+        <li style="margin-bottom: 10px;">&rarr; <a href="how-to-protect-confidential-pitch-decks-with-expiring-view-only-permissions-guide.html" style="color: var(--primary); font-weight: 500; text-decoration: none;">How to protect confidential pitch decks with expiring view-only permissions</a></li>
+        <li style="margin-bottom: 10px;">&rarr; <a href="how-to-extract-vector-graphics-from-architectural-pdf-plans-guide.html" style="color: var(--primary); font-weight: 500; text-decoration: none;">How to extract vector graphics from architectural PDF plans</a></li>
+    </ul>
+</div>
+</section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="/" class="nav-logo" style="display:inline-flex;">
+                    <div class="logo-icon">&#128196;</div>
+                    PDF<span>jin</span>
+                </a>
+                <p>The complete PDF toolkit built on open-source technology.</p>
+                <div class="footer-social">
+                    <a href="#" class="action-icon-link" aria-label="X">&#120143;</a>
+                    <a href="#" class="action-icon-link" aria-label="GitHub">&#8997;</a>
+                    <a href="#" class="action-icon-link" aria-label="LinkedIn">in</a>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h4>Convert</h4>
+                <ul>
+                    <li><a href="../pdf-to-word.html">PDF to Word</a></li>
+                    <li><a href="../word-to-pdf.html">Word to PDF</a></li>
+                    <li><a href="../pdf-to-jpg.html">PDF to JPG</a></li>
+                    <li><a href="../jpg-to-pdf.html">JPG to PDF</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Tools</h4>
+                <ul>
+                    <li><a href="../merge-pdf.html">Merge PDF</a></li>
+                    <li><a href="../split-pdf.html">Split PDF</a></li>
+                    <li><a href="../compress-pdf.html">Compress PDF</a></li>
+                    <li><a href="../sign-pdf.html">Sign PDF</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>AI Studio</h4>
+                <ul>
+                    <li><a href="../ai-pdf-chat.html">AI Chat</a></li>
+                    <li><a href="../ai-pdf-extraction.html">AI Extract</a></li>
+                    <li><a href="../ai-smart-rewrite.html">AI Rewrite</a></li>
+                    <li><a href="../ai-audio-overview.html">Audio Overview</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="../../about.html">About Us</a></li>
+                    <li><a href="../blog.html">Blog</a></li>
+                    <li><a href="../api-docs.html">API Docs</a></li>
+                    <li><a href="../../privacy.html">Privacy Policy</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <span>&copy; 2026 PDFjin. <a href="../../privacy.html" style="color: inherit; text-decoration: underline;">Privacy Policy</a> | <a href="../../terms.html" style="color: inherit; text-decoration: underline;">Terms</a> | <a href="../../contact.html" style="color: inherit; text-decoration: underline;">Contact</a></span>
+            <span>Made with &hearts; using open-source tools &middot; Hosted on <a href="https://cloud.google.com" target="_blank" rel="noopener">Google Cloud</a></span>
+        </div>
+    </footer>
+
+    <script src="../../js/main.js?v=3.3"></script>
+
+    <div id="toast-container"></div>
+    <script>
+        function copyBlogLink() {
+            navigator.clipboard.writeText(window.location.href).then(function() {
+                showToast("Link copied to clipboard!");
+            });
+        }
+        function showToast(message) {
+            const container = document.getElementById("toast-container");
+            const toast = document.createElement("div");
+            toast.className = "toast";
+            toast.innerHTML = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg> ${message}`;
+            container.appendChild(toast);
+            
+            // Trigger reflow
+            void toast.offsetWidth;
+            toast.classList.add("show");
+            
+            setTimeout(() => {
+                toast.classList.remove("show");
+                setTimeout(() => toast.remove(), 400);
+            }, 3000);
+        }
+    </script>
+</body>
+
+</html>

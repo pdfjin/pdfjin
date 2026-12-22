@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>PDFjin | How to create accessible PDF tables compliant with WCAG 2.1 AA</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../css/style.css">
+    <link rel="stylesheet" href="../../css/tool-page.css">
+    <link rel="stylesheet" href="../../css/blog.css">
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-G4FR9CKVZ0"></script>
+    <script>
+        (function () {
+            const targetApi = "https://pdfjin-api-97530578628.us-central1.run.app";
+            window.PDFJIN_API_URL = targetApi;
+            try {
+                const config = JSON.parse(localStorage.getItem('adminApiConfig') || '{}');
+                if (config.apiUrl && (config.apiUrl.includes('97530578628') || config.apiUrl.includes('asia-southeast1'))) {
+                    config.apiUrl = targetApi;
+                    localStorage.setItem('adminApiConfig', JSON.stringify(config));
+                }
+            } catch(e) {}
+            const logged = localStorage.getItem('isLoggedIn') === 'true' || sessionStorage.getItem('isLoggedIn') === 'true';
+            if (logged) {
+                document.documentElement.classList.add('is-logged-in');
+                window.isUserLoggedIn = true;
+            }
+        })();
+    </script>
+    <link rel="canonical" href="https://pdfjin.com/pages/blog/how-to-create-accessible-pdf-tables-compliant-with-wcag-2-1-aa-guide.html" />
+    <meta name="description" content="Learn all about How to create accessible PDF tables compliant with WCAG 2.1 AA. A comprehensive guide by PDFjin." />
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="How to create accessible PDF tables compliant with WCAG 2.1 AA | PDFjin" />
+    <meta property="og:description" content="Learn all about How to create accessible PDF tables compliant with WCAG 2.1 AA. A comprehensive guide by PDFjin." />
+    <meta property="og:image" content="https://pdfjin.com/assets/blog/hero/hero_how-to-create-accessible-pdf-tables-compliant-with-wcag-2-1-aa-guide.png" />
+    <meta property="og:url" content="https://pdfjin.com/pages/blog/how-to-create-accessible-pdf-tables-compliant-with-wcag-2-1-aa-guide.html" />
+    <meta property="og:site_name" content="PDFjin" />
+    
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="How to create accessible PDF tables compliant with WCAG 2.1 AA | PDFjin" />
+    <meta name="twitter:description" content="Learn all about How to create accessible PDF tables compliant with WCAG 2.1 AA. A comprehensive guide by PDFjin." />
+    <meta name="twitter:image" content="https://pdfjin.com/assets/blog/hero/hero_how-to-create-accessible-pdf-tables-compliant-with-wcag-2-1-aa-guide.png" />
+
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "How to create accessible PDF tables compliant with WCAG 2.1 AA",
+  "description": "Learn how to convert Excel to PDF while keeping perfect formatting and margins online for free. Turn XLS/XLSX spreadsheets into print-ready PDF sheets easy.",
+  "image": "https://pdfjin.com/assets/blog/hero/hero_how-to-create-accessible-pdf-tables-compliant-with-wcag-2-1-aa-guide.png",
+  "datePublished": "2026-09-26",
+  "author": {
+    "@type": "Organization",
+    "name": "PDFjin Content Team"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "PDFjin",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://pdfjin.com/assets/logo.png"
+    }
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://pdfjin.com/pages/blog/how-to-create-accessible-pdf-tables-compliant-with-wcag-2-1-aa-guide.html"
+  }
+}
+  </script>
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18124600701"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'AW-18124600701');
+    </script>
+
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4117768235037658" crossorigin="anonymous"></script>
+</head>
+
+<body class="blog-pos-page">
+
+    <!-- NAVIGATION -->
+    <nav class="navbar scrolled" role="navigation" aria-label="Main navigation">
+        <a href="/" class="nav-logo" aria-label="PDFjin Home">
+            <div class="logo-icon" aria-hidden="true">&#128196;</div>
+            PDF<span>jin</span>
+        </a>
+
+        <ul class="nav-links" id="navMenu">
+            <li><a href="/#services">Tools</a></li>
+            <li><a href="../blog.html">Blog</a></li>
+            <li><a href="../../index.html#how-it-works">How It Works</a></li>
+            <li><a href="/#features">Features</a></li>
+            <li><a href="/#pricing">Pricing</a></li>
+            <li><a href="../api-docs.html">API Docs</a></li>
+            <li class="guest-only"><a href="../auth.html">Sign In</a></li>
+            <li class="user-only">
+                <div class="nav-user-wrapper">
+                    <a href="../dashboard.html" class="user-profile-btn" title="Go to Dashboard">
+                        <span class="user-bubble" id="navUserBubble">U</span>
+                        <span class="user-status-dot"></span>
+                    </a>
+                    <a href="#" class="logout-link-simple" id="navLogout">Logout</a>
+                </div>
+            </li>
+            <li><a href="/#services" class="nav-cta" id="mainCTA">Get Started Free &rarr;</a></li>
+        </ul>
+
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+
+    <main class="blog-pos-wrapper">
+        <header class="blog-pos-header">
+            <span class="category-badge">Tutorial</span>
+            <h1>How to create accessible PDF tables compliant with WCAG 2.1 AA</h1>
+            <div class="blog-pos-meta">
+                <span>By PDFjin Content Team</span>
+                <span class="meta-divider">&bull;</span>
+                <span>Sep 26, 2026</span>
+                <span class="meta-divider">&bull;</span>
+                <span>6 min read</span>
+            </div>
+        
+            <div class="post-action-bar">
+                <span class="share-label">Share:</span>
+                <a href="#" class="action-icon-link facebook" aria-label="Share on Facebook" onclick="window.open('https://www.facebook.com/sharer/sharer.php?u=' + encodeURIComponent(window.location.href), '_blank'); return false;">
+                    <svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+                </a>
+                <a href="#" class="action-icon-link twitter" aria-label="Share on X" onclick="window.open('https://twitter.com/intent/tweet?url=' + encodeURIComponent(window.location.href) + '&text=' + encodeURIComponent(document.title), '_blank'); return false;">
+                    <svg viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"></path></svg>
+                </a>
+                <a href="#" class="action-icon-link linkedin" aria-label="Share on LinkedIn" onclick="window.open('https://www.linkedin.com/sharing/share-offsite/?url=' + encodeURIComponent(window.location.href), '_blank'); return false;">
+                    <svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                </a>
+                <a href="#" class="action-icon-link whatsapp" aria-label="Share on WhatsApp" onclick="window.open('https://api.whatsapp.com/send?text=' + encodeURIComponent(document.title + ' ' + window.location.href), '_blank'); return false;">
+                    <svg viewBox="0 0 24 24"><path d="M20.52 3.449A11.91 11.91 0 0 0 12 .002a11.96 11.96 0 0 0-10.22 17.84L.27 24l6.3-1.654A11.91 11.91 0 0 0 12 23.948a11.96 11.96 0 0 0 11.99-12c.002-3.197-1.24-6.205-3.47-8.499zM12 21.94c-2.58 0-5.11-1.04-6.95-2.88l-4.42 1.16 1.18-4.3C.44 14.12-.03 12.08.03 9.97.13 4.54 4.63.15 10.06.02a12.03 12.03 0 0 1 3.52 23.9z"></path><path d="M16.81 14.61c-.39-.2-2.31-1.14-2.67-1.27-.36-.13-.62-.2-.88.2-.26.39-1.01 1.27-1.24 1.53-.23.26-.47.3-.86.1-.39-.2-1.65-.61-3.14-1.95-1.16-1.04-1.94-2.33-2.17-2.73-.23-.39-.02-.6.18-.8.19-.19.39-.46.59-.69.19-.23.26-.39.39-.65.13-.26.06-.5-.03-.7-.1-.2-.88-2.12-1.21-2.9-.32-.76-.64-.66-.88-.67-.23-.01-.5-.01-.76-.01-.26 0-.69.1-1.05.49-.36.39-1.37 1.34-1.37 3.27 0 1.93 1.41 3.8 1.6 4.06.2.26 2.76 4.22 6.69 5.92.94.41 1.67.65 2.24.83.94.3 1.79.26 2.47.16.76-.11 2.31-.95 2.64-1.86.33-.91.33-1.69.23-1.86-.1-.17-.36-.27-.75-.47z"></path></svg>
+                </a>
+                <a href="#" class="action-icon-link instagram" aria-label="Copy link for Instagram" onclick="copyBlogLink(); return false;">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                </a>
+                <a href="#" class="action-icon-link tiktok" aria-label="Copy link for TikTok" onclick="copyBlogLink(); return false;">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 0h1.98c.144.715.54 1.617 1.235 2.512C12.895 3.389 13.797 4 15 4v2c-1.753 0-3.07-.814-4-1.829V11a5 5 0 1 1-5-5v2a3 3 0 1 0 3 3V0Z"></path></svg>
+                </a>
+            </div>
+        </header>
+
+        <div class="blog-pos-hero-image">
+            <img src="/assets/blog/hero/hero_how-to-create-accessible-pdf-tables-compliant-with-wcag-2-1-aa-guide.png" alt="Excel to PDF Illustration">
+        </div>
+
+        <section class="blog-pos-content">
+<h2>Foundational Elements for Accessible PDF Tables</h2>
+<p>Creating accessible PDF tables compliant with WCAG 2.1 AA requires correct structural tagging to ensure assistive technologies can interpret and navigate the data effectively. The core challenge is making the logical relationships within the table explicit, rather than relying solely on visual cues.</p>
+<p>To achieve compliance, focus on these critical elements from the outset:</p>
+<ul>
+    <li><strong>Logical Structure:</strong> Tables must be true data tables, not just visually formatted text. Avoid using tables for page layout.</li>
+    <li><strong>Correct Tagging:</strong> Every table needs appropriate PDF tags (<code>&lt;Table&gt;</code>, <code>&lt;TR&gt;</code>, <code>&lt;TH&gt;</code>, <code>&lt;TD&gt;</code>) to define its components.</li>
+    <li><strong>Header Scope:</strong> Table header cells (<code>&lt;TH&gt;</code>) must explicitly define their scope as either row or column headers. This links headers to their corresponding data cells.</li>
+    <li><strong>Reading Order:</strong> The content order in the Tags panel must match the visual and logical reading flow of the table.</li>
+</ul>
+
+<h2>Step-by-Step Table Creation and Tagging</h2>
+<p>Accessibility begins at the source. Designing and creating your table in its original authoring application is the most efficient way to achieve proper tagging in the final PDF.</p>
+
+<h3>Step 1 Design Your Table Logically</h3>
+<p>Before you even open your authoring software, plan your table structure. Aim for simplicity and clarity to minimize remediation efforts later.</p>
+<ul>
+    <li>Avoid merged or split cells; they complicate tagging and screen reader interpretation.</li>
+    <li>Ensure each header uniquely identifies its data.</li>
+    <li>Break down complex tables into multiple simpler tables if necessary, or be prepared for advanced tagging.</li>
+</ul>
+
+<h3>Step 2 Create in Authoring Software</h3>
+<p>Whether you're using Microsoft Word, Excel, or another program, leverage its native table features. This provides the best foundation for conversion.</p>
+<ul>
+    <li><strong>Microsoft Word:</strong> Use "Insert Table" and define header rows. Set "Repeat as header row at the top of each page" for multi-page tables.</li>
+    <li><strong>Microsoft Excel:</strong> Structure data logically with headers in the first row and/or column. Ensure no empty rows or columns break the data block. When ready, you can convert your well-structured spreadsheet to PDF using a tool like <a href="https://pdfjin.com/pages/excel-to-pdf.html" style="text-decoration: underline;">PDFjin's Excel to PDF converter</a>.</li>
+    <li><strong>HTML:</strong> Use proper <code>&lt;table&gt;</code>, <code>&lt;thead&gt;</code>, <code>&lt;tbody&gt;</code>, <code>&lt;th&gt;</code>, and <code>&lt;td&gt;</code> tags, including <code>scope="col"</code> or <code>scope="row"</code> attributes. Convert to PDF using reliable methods.</li>
+</ul>
+
+<h3>Step 3 Convert to Tagged PDF</h3>
+<p>The conversion process from your source document to PDF is crucial for preserving or generating initial accessibility tags.</p>
+<ul>
+    <li>Always choose options that produce a "Tagged PDF." In Word or Excel, use "Save as Adobe PDF" or "Print to Adobe PDF" and ensure "Enable Accessibility and Reflow with Tagged Adobe PDF" is checked in the options.</li>
+    <li>Avoid printing to generic PDF printers, which often strip accessibility information.</li>
+</ul>
+
+<h3>Step 4 Verify and Remediate Tags in Acrobat Pro</h3>
+<p>Even with careful source preparation, manual verification and remediation in Adobe Acrobat Pro or a similar PDF editing tool are almost always necessary.</p>
+<ul>
+    <li><strong>Open the Tags Panel:</strong> Navigate to the Accessibility Tools panel and open the "Tags" panel. Expand the <code>&lt;Table&gt;</code> tag to inspect its structure.</li>
+    <li><strong>Inspect Table Structure:</strong> Verify that your table has a logical hierarchy: <code>&lt;Table&gt;</code> &gt; <code>&lt;TBody&gt;</code> (or <code>&lt;THead&gt;</code>, <code>&lt;TFoot&gt;</code>) &gt; <code>&lt;TR&gt;</code> &gt; <code>&lt;TH&gt;</code> / <code>&lt;TD&gt;</code>. Adjust any incorrect tags by right-clicking and selecting "Properties" or using the "Reading Order" tool.</li>
+    <li><strong>Set Header Scope:</strong> Right-click each <code>&lt;TH&gt;</code> tag, go to "Properties," then the "Tag" tab. In the "Type" dropdown, select "Table Header Cell." Crucially, in the "Scope" dropdown, select "Row" or "Column" as appropriate.</li>
+    <li><strong>Address Complex Tables:</strong> For tables with multiple header levels (e.g., headers spanning multiple columns), you'll need to use the "ID" and "Headers" attributes. Assign a unique ID to each <code>&lt;TH&gt;</code>, then list these IDs in the "Headers" attribute of the corresponding <code>&lt;TD&gt;</code> cells.</li>
+    <li><strong>Check Reading Order:</strong> Use the "Reading Order" tool (part of the Accessibility tools) to verify that the content in your table is read in the correct logical sequence. Drag and reorder elements in the "Order" panel if necessary.</li>
+</ul>
+<p>If your PDF requires extensive structural adjustments or if you need to <a href="https://pdfjin.com/pages/edit-pdf.html" style="text-decoration: underline;">edit the PDF</a> in other ways, dedicated online tools can streamline the process.</p>
+
+<h2>Common Pitfalls and How to Avoid Them</h2>
+<p>Prevent these common mistakes to save remediation time and ensure robust accessibility:</p>
+<ul>
+    <li><strong>Scanned Images of Tables:</strong> Never use a scanned image of a table. Assistive technologies cannot read text within images. Recreate the table or use OCR (Optical Character Recognition) followed by proper tagging.</li>
+    <li><strong>Layout Tables:</strong> Using tables solely for visual layout, not data, is a critical accessibility barrier. Screen readers will attempt to interpret them as data tables, leading to confusion. Use CSS for layout instead.</li>
+    <li><strong>Missing Header Scope:</strong> Forgetting to set the <code>scope</code> attribute on <code>&lt;TH&gt;</code> tags is a frequent oversight that breaks the link between headers and data for screen reader users.</li>
+    <li><strong>Merged Cells:</strong> While visually appealing, merged cells severely complicate or break the logical structure for assistive technologies. Design tables without them if possible.</li>
+    <li><strong>Incorrect Reading Order:</strong> If the logical reading order in the Tags panel does not match the visual flow, users of assistive technologies will experience a disjointed narrative.</li>
+</ul>
+
+<h2>Testing for WCAG 2.1 AA Compliance</h2>
+<p>Thorough testing is the final step to guarantee your tables meet accessibility standards.</p>
+<ul>
+    <li><strong>Automated Accessibility Checker:</strong> Use Acrobat Pro's built-in "Accessibility Checker" (Full Check). Pay close attention to table-related warnings and errors, such as "Table — Row and column header cells association."</li>
+    <li><strong>Manual Tags Panel Inspection:</strong> Visually inspect the Tags panel. Expand the <code>&lt;Table&gt;</code> tag and ensure every <code>&lt;TH&gt;</code> has a scope and that all table elements are present and in the correct hierarchy.</li>
+    <li><strong>Screen Reader Testing:</strong> This is paramount. Navigate your PDF using a screen reader (e.g., NVDA, JAWS, VoiceOver). Can you understand the table's structure and data relationships? Are headers announced correctly?</li>
+    <li><strong>WCAG 2.1 AA Checklist Review:</strong> Specifically check against Success Criterion 1.3.1 (Info and Relationships) and 1.3.2 (Meaningful Sequence), which directly apply to table accessibility.</li>
+</ul>
+
+<p>Ensuring your PDF tables are WCAG 2.1 AA compliant is a critical step towards inclusive digital content. PDFjin offers a range of tools to help manage your PDF documents efficiently, from converting source files to editing and protecting them online, helping you maintain accessibility and quality.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="related-posts-container" style="margin-top: 40px; padding-top: 20px; border-top: 1px solid #eaeaea;">
+    <h3>Related Articles</h3>
+    <ul style="list-style: none; padding: 0; line-height: 1.8;">
+        <li style="margin-bottom: 10px;">&rarr; <a href="merge-multiple-pdfs-guide.html" style="color: var(--primary); font-weight: 500; text-decoration: none;">The Best Way to Merge Multiple PDF Files into One Document Free</a></li>
+        <li style="margin-bottom: 10px;">&rarr; <a href="the-technical-nuances-of-high-fidelity-pdf-to-word-conversion-guide.html" style="color: var(--primary); font-weight: 500; text-decoration: none;">The Technical Nuances of High-Fidelity PDF to Word Conversion</a></li>
+        <li style="margin-bottom: 10px;">&rarr; <a href="how-to-fix-broken-text-formatting-in-converted-pdf-files-using-ai-guide.html" style="color: var(--primary); font-weight: 500; text-decoration: none;">How to fix broken text formatting in converted PDF files using AI</a></li>
+        <li style="margin-bottom: 10px;">&rarr; <a href="how-to-extract-financial-tables-from-pdf-to-excel-using-ai-guide.html" style="color: var(--primary); font-weight: 500; text-decoration: none;">How to extract financial tables from PDF to Excel using AI</a></li>
+        <li style="margin-bottom: 10px;">&rarr; <a href="how-to-optimize-pdf-files-for-fast-web-view-and-byte-serving-guide.html" style="color: var(--primary); font-weight: 500; text-decoration: none;">How to optimize PDF files for fast web view and byte serving</a></li>
+        <li style="margin-bottom: 10px;">&rarr; <a href="how-to-fill-out-an-interactive-pdf-form-on-mobile-devices-guide.html" style="color: var(--primary); font-weight: 500; text-decoration: none;">How to fill out an interactive PDF form on mobile devices</a></li>
+        <li style="margin-bottom: 10px;">&rarr; <a href="how-to-combine-word-excel-and-images-into-one-pdf-binder-guide.html" style="color: var(--primary); font-weight: 500; text-decoration: none;">How to combine Word Excel and Images into one PDF binder</a></li>
+        <li style="margin-bottom: 10px;">&rarr; <a href="how-to-batch-extract-email-attachments-and-compile-them-into-a-unified-pdf-guide.html" style="color: var(--primary); font-weight: 500; text-decoration: none;">How to batch extract email attachments and compile them into a unified PDF</a></li>
+        <li style="margin-bottom: 10px;">&rarr; <a href="how-to-convert-scanned-handwritten-pdf-to-text-using-advanced-ai-guide.html" style="color: var(--primary); font-weight: 500; text-decoration: none;">How to convert scanned handwritten PDF to text using advanced AI</a></li>
+        <li style="margin-bottom: 10px;">&rarr; <a href="best-practices-for-pdf-accessibility-and-screen-readers-guide.html" style="color: var(--primary); font-weight: 500; text-decoration: none;">Best practices for PDF accessibility and screen readers</a></li>
+    </ul>
+</div>
+</section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="/" class="nav-logo" style="display:inline-flex;">
+                    <div class="logo-icon">&#128196;</div>
+                    PDF<span>jin</span>
+                </a>
+                <p>The complete PDF toolkit built on open-source technology.</p>
+                <div class="footer-social">
+                    <a href="#" class="action-icon-link" aria-label="X">&#120143;</a>
+                    <a href="#" class="action-icon-link" aria-label="GitHub">&#8997;</a>
+                    <a href="#" class="action-icon-link" aria-label="LinkedIn">in</a>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h4>Convert</h4>
+                <ul>
+                    <li><a href="../pdf-to-word.html">PDF to Word</a></li>
+                    <li><a href="../word-to-pdf.html">Word to PDF</a></li>
+                    <li><a href="../pdf-to-jpg.html">PDF to JPG</a></li>
+                    <li><a href="../jpg-to-pdf.html">JPG to PDF</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Tools</h4>
+                <ul>
+                    <li><a href="../merge-pdf.html">Merge PDF</a></li>
+                    <li><a href="../split-pdf.html">Split PDF</a></li>
+                    <li><a href="../compress-pdf.html">Compress PDF</a></li>
+                    <li><a href="../sign-pdf.html">Sign PDF</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>AI Studio</h4>
+                <ul>
+                    <li><a href="../ai-pdf-chat.html">AI Chat</a></li>
+                    <li><a href="../ai-pdf-extraction.html">AI Extract</a></li>
+                    <li><a href="../ai-smart-rewrite.html">AI Rewrite</a></li>
+                    <li><a href="../ai-audio-overview.html">Audio Overview</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="../../about.html">About Us</a></li>
+                    <li><a href="../blog.html">Blog</a></li>
+                    <li><a href="../api-docs.html">API Docs</a></li>
+                    <li><a href="../../privacy.html">Privacy Policy</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <span>&copy; 2026 PDFjin. <a href="../../privacy.html" style="color: inherit; text-decoration: underline;">Privacy Policy</a> | <a href="../../terms.html" style="color: inherit; text-decoration: underline;">Terms</a> | <a href="../../contact.html" style="color: inherit; text-decoration: underline;">Contact</a></span>
+            <span>Made with &hearts; using open-source tools &middot; Hosted on <a href="https://cloud.google.com" target="_blank" rel="noopener">Google Cloud</a></span>
+        </div>
+    </footer>
+
+    <script src="../../js/main.js?v=3.3"></script>
+
+    <div id="toast-container"></div>
+    <script>
+        function copyBlogLink() {
+            navigator.clipboard.writeText(window.location.href).then(function() {
+                showToast("Link copied to clipboard!");
+            });
+        }
+        function showToast(message) {
+            const container = document.getElementById("toast-container");
+            const toast = document.createElement("div");
+            toast.className = "toast";
+            toast.innerHTML = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg> ${message}`;
+            container.appendChild(toast);
+            
+            // Trigger reflow
+            void toast.offsetWidth;
+            toast.classList.add("show");
+            
+            setTimeout(() => {
+                toast.classList.remove("show");
+                setTimeout(() => toast.remove(), 400);
+            }, 3000);
+        }
+    </script>
+</body>
+
+</html>
