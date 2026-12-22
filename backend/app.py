@@ -181,9 +181,9 @@ async def unified_middleware(request: Request, call_next):
     if "last-modified" in response.headers:
         del response.headers["last-modified"]
         
-    # Prevent aggressive heuristic caching of HTML files
+    # Allow brief caching with revalidation (preserves bfcache & Core Web Vitals)
     if "text/html" in response.headers.get("content-type", ""):
-        response.headers["Cache-Control"] = "no-cache, no-store, must-revalidate"
+        response.headers["Cache-Control"] = "public, max-age=300, must-revalidate"
     
     return add_cors(response)
 

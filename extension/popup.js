@@ -133,11 +133,16 @@ function handleFiles(files) {
 }
 
 function renderFileList() {
-    fileList.innerHTML = '';
+    fileList.textContent = '';
     selectedFiles.forEach(file => {
         const div = document.createElement('div');
         div.className = 'file-item';
-        div.innerHTML = `<span>${file.name}</span> <span>${(file.size / (1024*1024)).toFixed(2)} MB</span>`;
+        const nameSpan = document.createElement('span');
+        nameSpan.textContent = file.name;
+        const sizeSpan = document.createElement('span');
+        sizeSpan.textContent = `${(file.size / (1024 * 1024)).toFixed(2)} MB`;
+        div.appendChild(nameSpan);
+        div.appendChild(sizeSpan);
         fileList.appendChild(div);
     });
     fileList.classList.remove('hidden');
@@ -243,16 +248,13 @@ async function processPDF() {
 function downloadResult() {
     if (!processedBlob) return;
     const url = URL.createObjectURL(processedBlob);
-    
-    // Trigger download via Chrome API
-    chrome.downloads.download({
-        url: url,
-        filename: processedFilename,
-        saveAs: true
-    }, () => {
-        // Cleanup object URL after a short delay
-        setTimeout(() => URL.revokeObjectURL(url), 1000);
-    });
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = processedFilename;
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 1500);
 }
 
 

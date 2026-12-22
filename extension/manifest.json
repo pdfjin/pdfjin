@@ -1,11 +1,12 @@
 {
   "manifest_version": 3,
-  "name": "PDFjin - Smart PDF Toolkit",
-  "version": "1.0",
-  "description": "Compress, Merge, and process PDFs directly from your browser.",
+  "name": "PDFjin - Free AI PDF Toolkit (Compress, Merge & Convert)",
+  "version": "1.1.0",
+  "description": "Compress, merge, convert & protect PDFs directly in Chrome, plus 1-click access to AI Contract Auditor, Smart Redact & Form Filler.",
+  "homepage_url": "https://pdfjin.com",
   "action": {
     "default_popup": "popup.html",
-    "default_title": "PDFjin"
+    "default_title": "PDFjin - AI PDF Toolkit"
   },
   "permissions": [
     "storage"
