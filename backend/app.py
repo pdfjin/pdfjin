@@ -374,6 +374,23 @@ async def serve_faq_page(faq_name: str):
         return FileResponse(target)
     raise HTTPException(status_code=404)
 
+@app.get("/guides")
+@app.get("/guides/")
+async def serve_guides_hub():
+    target = os.path.join("static_frontend", "guides", "index.html")
+    if os.path.exists(target):
+        return FileResponse(target)
+    raise HTTPException(status_code=404)
+
+@app.get("/guides/{guide_name}")
+async def serve_guide_page(guide_name: str):
+    safe_name = os.path.basename(guide_name)
+    filename = safe_name if safe_name.endswith(".html") else f"{safe_name}.html"
+    target = os.path.join("static_frontend", "guides", filename)
+    if os.path.exists(target):
+        return FileResponse(target)
+    raise HTTPException(status_code=404)
+
 @app.get("/admin")
 async def admin_shortcut():
     # Shortcut for /admin -> /pages/admin.html

@@ -98,6 +98,25 @@ def generate_sitemaps():
                     "priority": "0.9"
                 })
 
+    # 6. Scan Tool Guides Hub & Individual Guides
+    guides_dir = os.path.join(FRONTEND_DIR, "guides")
+    if os.path.exists(guides_dir):
+        hub_path = os.path.join(guides_dir, "index.html")
+        if os.path.exists(hub_path):
+            urls.append({
+                "loc": f"{BASE_URL}/guides/",
+                "lastmod": get_file_date(hub_path),
+                "priority": "0.95"
+            })
+        for file in sorted(os.listdir(guides_dir)):
+            if file.endswith(".html") and file != "index.html":
+                file_path = os.path.join(guides_dir, file)
+                urls.append({
+                    "loc": f"{BASE_URL}/guides/{file}",
+                    "lastmod": get_file_date(file_path),
+                    "priority": "0.85"
+                })
+
     # Build XML helper
     def build_xml(url_list, output_path):
         xml_lines = [

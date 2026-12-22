@@ -417,7 +417,7 @@
 
         <ul class="nav-links" id="navMenu">
             <li><a href="/#services">Tools</a></li>
-            <li><a href="blog.html">Blog</a></li>
+            <li><a href="/guides/">Guides</a></li><li><a href="blog.html">Blog</a></li>
             <li><a href="../index.html#how-it-works">How It Works</a></li>
             <li><a href="/#features">Features</a></li>
             <li><a href="/#pricing">Pricing</a></li>
@@ -458,40 +458,40 @@
             <!-- STEP 1: UPLOAD AND CONTEXT -->
             <div id="uploadView">
                 <div class="tool-header">
-                    <span class="tool-icon-large">✍️</span>
+                    <span class="tool-icon-large">âœï¸</span>
                     <h1 class="tool-title">AI PDF Form Filler - Auto-Fill PDF Forms with AI Free</h1>
                     <p class="tool-subtitle">Let AI automatically fill in PDF forms using your data - upload a form, provide information once, and AI completes all fields intelligently. Eliminate repetitive manual form filling forever.</p>
                 </div>
 
                 <label class="drop-zone" id="dropZone" for="fileInput" tabindex="0" aria-label="Click or drag to upload PDF">
-                    <span class="drop-zone-icon">📂</span>
+                    <span class="drop-zone-icon">ðŸ“‚</span>
                     <p class="drop-zone-text" id="dropZoneText">Drop your PDF form here or <span style="color:#8b5cf6;text-decoration:underline;">click to browse</span></p>
-                    <p class="drop-zone-hint">Supports interactive fillable PDF forms · up to 50MB</p>
+                    <p class="drop-zone-hint">Supports interactive fillable PDF forms Â· up to 50MB</p>
                     <input type="file" id="fileInput" class="file-input" accept=".pdf" />
                 </label>
 
                 <div id="contextSection" class="context-section">
                     <label style="font-weight: 700; font-size: 1rem; color: #1e293b; display: block; margin-bottom: 8px;">
-                        💡 Your Profile / Background Context:
+                        ðŸ’¡ Your Profile / Background Context:
                     </label>
                     <textarea id="contextInput" placeholder="Describe yourself or the information needed to fill the form. E.g., Jane Doe, born October 24, 1992, living at 456 Elm St, Seattle, WA. Email: jane.doe@example.com..." style="width: 100%; height: 120px; border-radius: 12px; border: 1px solid #cbd5e1; padding: 14px; font-family: inherit; font-size: 0.95rem; resize: none; margin-bottom: 15px; outline: none; transition: border-color 0.2s;" onfocus="this.style.borderColor='#8b5cf6'"></textarea>
                     
                     <div style="display: flex; gap: 10px; margin-bottom: 30px; flex-wrap: wrap; align-items: center;">
                         <span style="font-size: 0.85rem; color: #64748b; font-weight: 600;">Quick-fill profile template:</span>
-                        <button class="tpl-btn" onclick="applyTemplate('jane')" type="button">👤 Jane Doe (Designer)</button>
-                        <button class="tpl-btn" onclick="applyTemplate('bob')" type="button">💼 Bob Smith (Developer)</button>
+                        <button class="tpl-btn" onclick="applyTemplate('jane')" type="button">ðŸ‘¤ Jane Doe (Designer)</button>
+                        <button class="tpl-btn" onclick="applyTemplate('bob')" type="button">ðŸ’¼ Bob Smith (Developer)</button>
                     </div>
                 </div>
 
                 <button class="btn-action" id="suggestBtn" disabled>
-                    ⚡ Scan & Suggest Fields with AI
+                    âš¡ Scan & Suggest Fields with AI
                 </button>
             </div>
 
             <!-- STEP 2: FIELDS REVIEW -->
             <div id="reviewView" style="display: none;">
                 <div class="tool-header" style="margin-bottom: 25px;">
-                    <span class="tool-icon-large">🔍</span>
+                    <span class="tool-icon-large">ðŸ”</span>
                     <h1 class="tool-title" style="font-size: 2rem;">Review Suggested Values</h1>
                     <p class="tool-subtitle">Verify and adjust the values suggested by our AI before saving your PDF.</p>
                 </div>
@@ -507,7 +507,7 @@
                     </div>
 
                     <button class="btn-action" id="fillBtn">
-                        💾 Save & Download Completed PDF
+                        ðŸ’¾ Save & Download Completed PDF
                     </button>
                 </div>
             </div>
@@ -648,7 +648,7 @@
                 <h4>Company</h4>
                 <ul>
                     <li><a href="../about.html">About Us</a></li>
-                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="/guides/">Guides</a></li><li><a href="blog.html">Blog</a></li>
                     <li><a href="api-docs.html">API Docs</a></li>
                     <li><a href="../privacy.html">Privacy Policy</a></li>
                 </ul>
@@ -708,7 +708,7 @@
                     return;
                 }
                 selectedFile = file;
-                dropZoneText.innerHTML = `📄 <strong>${file.name}</strong> selected!`;
+                dropZoneText.innerHTML = `ðŸ“„ <strong>${file.name}</strong> selected!`;
                 dropZone.style.borderColor = '#8b5cf6';
                 dropZone.style.background = '#f5f3ff';
                 // Reveal profile context section now that a file is chosen
@@ -792,7 +792,7 @@
                 if (fields.length === 0) {
                     fieldsContainer.innerHTML = `
                         <div style="text-align: center; padding: 30px; background: #fffbeb; border-radius: 12px; border: 1px solid #fde68a; margin-bottom: 20px;">
-                            <span style="font-size: 2.5rem;">⚠️</span>
+                            <span style="font-size: 2.5rem;">âš ï¸</span>
                             <h3 style="color: #b45309; font-weight: 700; margin-top: 10px;">No Form Fields Detected</h3>
                             <p style="color: #d97706; font-size: 0.9rem;">We couldn't detect any interactive input fields in this PDF. Please ensure the PDF is a fillable/interactive form.</p>
                         </div>

@@ -113,7 +113,7 @@
 
         <ul class="nav-links" id="navMenu">
             <li><a href="/#services">Tools</a></li>
-            <li><a href="blog.html">Blog</a></li>
+            <li><a href="/guides/">Guides</a></li><li><a href="blog.html">Blog</a></li>
             <li><a href="../index.html#how-it-works">How It Works</a></li>
             <li><a href="/#features">Features</a></li>
             <li><a href="/#pricing">Pricing</a></li>
@@ -140,14 +140,14 @@
         <div class="section-inner">
             <div class="tool-card shadow-lg" id="extractionState" style="max-width: 800px; margin: 0 auto;">
                 <div class="tool-header">
-                    <div class="tool-icon-large" style="background: rgba(16, 185, 129, 0.1); color: #10b981;">📊</div>
+                    <div class="tool-icon-large" style="background: rgba(16, 185, 129, 0.1); color: #10b981;">ðŸ“Š</div>
                     <h1 class="tool-title">AI PDF Data Extraction - Extract Tables and Text from PDFs Free</h1>
                     <p class="tool-subtitle">Use AI to intelligently extract structured data, tables, and text from any PDF document online - ideal for bulk data processing, form digitization, and automated report analysis.</p>
                 </div>
 
                 <div class="upload-area">
                     <div class="drop-zone" id="dropZone">
-                        <div class="drop-zone-icon">📥</div>
+                        <div class="drop-zone-icon">ðŸ“¥</div>
                         <p class="drop-zone-text">Upload PDF to start Extraction</p>
                         <p class="drop-zone-hint">Optimized for: Invoices, Receipts, Academic Papers, and Financial Reports.</p>
                         <input type="file" id="fileInput" class="file-input" accept="application/pdf" />
@@ -340,7 +340,7 @@
                 <h4>Company</h4>
                 <ul>
                     <li><a href="../about.html">About Us</a></li>
-                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="/guides/">Guides</a></li><li><a href="blog.html">Blog</a></li>
                     <li><a href="api-docs.html">API Docs</a></li>
                     <li><a href="../privacy.html">Privacy Policy</a></li>
                 </ul>
@@ -370,7 +370,7 @@
             a.click();
         });
 
-        // Excel (XLS) download — converts extracted JSON into a multi-sheet workbook
+        // Excel (XLS) download â€” converts extracted JSON into a multi-sheet workbook
         document.getElementById('downloadExcel')?.addEventListener('click', () => {
             const jsonText = document.getElementById('jsonPreview')?.textContent;
             if (!jsonText || jsonText.includes('Initializing')) {

@@ -221,7 +221,7 @@
 
         <ul class="nav-links" id="navMenu">
             <li><a href="/#services">Tools</a></li>
-            <li><a href="blog.html">Blog</a></li>
+            <li><a href="/guides/">Guides</a></li><li><a href="blog.html">Blog</a></li>
             <li><a href="../index.html#how-it-works">How It Works</a></li>
             <li><a href="/#features">Features</a></li>
             <li><a href="/#pricing">Pricing</a></li>
@@ -291,7 +291,7 @@
                     <div class="processing-spinner" style="margin: 0 auto;"></div><p>Processing payment...</p>
                 </div>
                 <div class="checkout-success" id="checkoutsuccess" style="display:none; text-align:center; margin-top:20px;">
-                    <div class="success-checkmark" style="font-size:3rem; color:green; margin-bottom:10px;">✔</div>
+                    <div class="success-checkmark" style="font-size:3rem; color:green; margin-bottom:10px;">âœ”</div>
                     <h3 style="margin:0;">Payment successful!</h3><p style="color:#64748b; margin-top:5px;">Redirecting to dashboard...</p>
                 </div>
                 <div class="secure-badge">
@@ -321,7 +321,7 @@
                 const cfg = await cfgRes.json();
                 if (cfg.stripe_pub_key && cfg.stripe_pub_key.startsWith('pk_') && typeof Stripe !== 'undefined') {
                     stripeInstance = Stripe(cfg.stripe_pub_key);
-                    console.log('PDFjin: Stripe initialized with live key ✅');
+                    console.log('PDFjin: Stripe initialized with live key âœ…');
                 }
                 if (cfg.paypal_client_id) {
                     paypalClientId = cfg.paypal_client_id;

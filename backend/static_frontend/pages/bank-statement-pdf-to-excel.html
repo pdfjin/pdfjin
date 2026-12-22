@@ -145,7 +145,7 @@
 
         <ul class="nav-links" id="navMenu">
             <li><a href="/#services">Tools</a></li>
-            <li><a href="blog.html">Blog</a></li>
+            <li><a href="/guides/">Guides</a></li><li><a href="blog.html">Blog</a></li>
             <li><a href="../index.html#how-it-works">How It Works</a></li>
             <li><a href="/#features">Features</a></li>
             <li><a href="/#pricing">Pricing</a></li>
@@ -172,14 +172,14 @@
         <div class="section-inner">
             <div class="tool-card shadow-lg" id="extractionState" style="max-width: 800px; margin: 0 auto;">
                 <div class="tool-header">
-                    <div class="tool-icon-large" style="background: rgba(16, 185, 129, 0.1); color: #10b981;">📊</div>
+                    <div class="tool-icon-large" style="background: rgba(16, 185, 129, 0.1); color: #10b981;">ðŸ“Š</div>
                     <h1 class="tool-title">Bank Statement PDF to Excel & CSV - AI Transaction Extractor</h1>
-                    <p class="tool-subtitle">Turn multi-page bank statements and credit card PDFs into clean, structured Excel/CSV tables automatically—no manual retyping.</p>
+                    <p class="tool-subtitle">Turn multi-page bank statements and credit card PDFs into clean, structured Excel/CSV tables automaticallyâ€”no manual retyping.</p>
                 </div>
 
                 <div class="upload-area">
                     <div class="drop-zone" id="dropZone">
-                        <div class="drop-zone-icon">📥</div>
+                        <div class="drop-zone-icon">ðŸ“¥</div>
                         <p class="drop-zone-text">Upload PDF to start Extraction</p>
                         <p class="drop-zone-hint">Optimized for: Invoices, Receipts, Academic Papers, and Financial Reports.</p>
                         <input type="file" id="fileInput" class="file-input" accept="application/pdf" />
@@ -330,7 +330,7 @@
             <li>&#10003; Clean Date, Merchant Description, Debit, Credit & Balance columns</li><li>&#10003; Handles multi-page statements and wrapped transaction lines</li><li>&#10003; Works on both digital downloads and scanned paper statements</li><li>&#10003; Ready for tax prep, bookkeeping, QuickBooks, and expense tracking</li>
         </ul>
         <h2 style="font-size:1.45rem;color:#0f172a;margin-bottom:16px;padding-top:16px;border-top:1px solid #e2e8f0;">Frequently Asked Questions</h2>
-        <div style="margin-bottom:16px;"><h3 style="font-size:1.05rem;color:#0f172a;margin-bottom:4px;">Does this work on scanned bank statement PDFs?</h3><p style="color:#475569;font-size:0.95rem;line-height:1.6;">Yes. Our multimodal AI vision reads both native digital PDFs and scanned statements to extract structured columns like Date, Description, Debit, Credit, and Balance.</p></div><div style="margin-bottom:16px;"><h3 style="font-size:1.05rem;color:#0f172a;margin-bottom:4px;">Which banks are supported?</h3><p style="color:#475569;font-size:0.95rem;line-height:1.6;">It works with statements from Chase, Bank of America, Wells Fargo, Citi, Capital One, HSBC, Barclays, and virtually any international bank format.</p></div><div style="margin-bottom:16px;"><h3 style="font-size:1.05rem;color:#0f172a;margin-bottom:4px;">Can I export directly to Excel or JSON for accounting?</h3><p style="color:#475569;font-size:0.95rem;line-height:1.6;">Yes—extract clean structured tables ready for Excel, Google Sheets, QuickBooks, or Xero.</p></div>
+        <div style="margin-bottom:16px;"><h3 style="font-size:1.05rem;color:#0f172a;margin-bottom:4px;">Does this work on scanned bank statement PDFs?</h3><p style="color:#475569;font-size:0.95rem;line-height:1.6;">Yes. Our multimodal AI vision reads both native digital PDFs and scanned statements to extract structured columns like Date, Description, Debit, Credit, and Balance.</p></div><div style="margin-bottom:16px;"><h3 style="font-size:1.05rem;color:#0f172a;margin-bottom:4px;">Which banks are supported?</h3><p style="color:#475569;font-size:0.95rem;line-height:1.6;">It works with statements from Chase, Bank of America, Wells Fargo, Citi, Capital One, HSBC, Barclays, and virtually any international bank format.</p></div><div style="margin-bottom:16px;"><h3 style="font-size:1.05rem;color:#0f172a;margin-bottom:4px;">Can I export directly to Excel or JSON for accounting?</h3><p style="color:#475569;font-size:0.95rem;line-height:1.6;">Yesâ€”extract clean structured tables ready for Excel, Google Sheets, QuickBooks, or Xero.</p></div>
         <div style="margin-top:24px;padding-top:16px;border-top:1px solid #e2e8f0;font-size:0.9rem;color:#475569;">
             Explore more AI PDF workflows:
             <a href="ai-lease-agreement-reviewer.html" style="color:#4f46e5;margin-right:12px;">Lease Reviewer</a>
@@ -390,7 +390,7 @@
                 <h4>Company</h4>
                 <ul>
                     <li><a href="../about.html">About Us</a></li>
-                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="/guides/">Guides</a></li><li><a href="blog.html">Blog</a></li>
                     <li><a href="api-docs.html">API Docs</a></li>
                     <li><a href="../privacy.html">Privacy Policy</a></li>
                 </ul>
@@ -420,7 +420,7 @@
             a.click();
         });
 
-        // Excel (XLS) download — converts extracted JSON into a multi-sheet workbook
+        // Excel (XLS) download â€” converts extracted JSON into a multi-sheet workbook
         document.getElementById('downloadExcel')?.addEventListener('click', () => {
             const jsonText = document.getElementById('jsonPreview')?.textContent;
             if (!jsonText || jsonText.includes('Initializing')) {

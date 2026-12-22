@@ -481,7 +481,7 @@
 
         <ul class="nav-links" id="navMenu">
             <li><a href="/#services">Tools</a></li>
-            <li><a href="blog.html">Blog</a></li>
+            <li><a href="/guides/">Guides</a></li><li><a href="blog.html">Blog</a></li>
             <li><a href="../index.html#how-it-works">How It Works</a></li>
             <li><a href="/#features">Features</a></li>
             <li><a href="/#pricing">Pricing</a></li>
@@ -514,7 +514,7 @@
                 </div>
                 
                 <div class="tool-header" style="border-bottom: none; padding-bottom: 1.5rem;">
-                    <div class="tool-icon-large" style="background: rgba(255, 59, 48, 0.08); border-color: rgba(255, 59, 48, 0.2); box-shadow: 0 8px 24px rgba(255, 59, 48, 0.15); color: #ff3b30;">🛡️</div>
+                    <div class="tool-icon-large" style="background: rgba(255, 59, 48, 0.08); border-color: rgba(255, 59, 48, 0.2); box-shadow: 0 8px 24px rgba(255, 59, 48, 0.15); color: #ff3b30;">ðŸ›¡ï¸</div>
                     <h1 class="tool-title">Redact Bank Statement PDF - Auto-Hide Account Numbers & PII</h1>
                     <p class="tool-subtitle">Automatically detect and permanently black out account numbers, SSNs, addresses, and sensitive transactions from your bank statement PDF in seconds.</p>
                 </div>
@@ -523,7 +523,7 @@
                     <!-- Drop Zone View -->
                     <div>
                         <div class="drop-zone" id="dropZone">
-                            <span class="drop-zone-icon" style="color: #ff3b30;">🛡️</span>
+                            <span class="drop-zone-icon" style="color: #ff3b30;">ðŸ›¡ï¸</span>
                             <p class="drop-zone-text">Upload PDF to Smart Redact</p>
                             <p class="drop-zone-hint">Local & Cloud AI scanning secure framework (up to 50MB)</p>
                             <input type="file" id="fileInput" class="file-input" accept="application/pdf" />
@@ -532,7 +532,7 @@
 
                     <!-- Opening status -->
                     <div id="loadingStatus" style="display: none; padding: 20px; font-weight: 600;">
-                        <span class="spinner">⏳</span> Opening document...
+                        <span class="spinner">â³</span> Opening document...
                     </div>
 
                     <!-- Editor UI -->
@@ -543,10 +543,10 @@
                             <aside class="redact-sidebar">
                                 
                                 <div class="sidebar-section">
-                                    <h3>🛡️ AI Redaction Center</h3>
+                                    <h3>ðŸ›¡ï¸ AI Redaction Center</h3>
                                     <p class="sidebar-help">Scans through text patterns and deploys ML model nodes to capture contextual sensitive entities.</p>
                                     <button class="btn-action-redact" id="aiScanBtn">
-                                        🛡️ Run AI Deep Scan
+                                        ðŸ›¡ï¸ Run AI Deep Scan
                                     </button>
                                     
                                     <div id="scanProgressContainer" style="display: none; margin-top: 15px;">
@@ -558,7 +558,7 @@
                                 </div>
 
                                 <div class="sidebar-section">
-                                    <h3>🔍 Search & Redact Matches</h3>
+                                    <h3>ðŸ” Search & Redact Matches</h3>
                                     <p class="sidebar-help">Enter manual target phrases (e.g. key figures, names) to redact all instances instantly.</p>
                                     <div class="search-input-group">
                                         <input type="text" id="manualSearchInput" placeholder="Keyword or pattern..." />
@@ -567,24 +567,24 @@
                                 </div>
 
                                 <div class="sidebar-section">
-                                    <h3>🎨 Redaction Settings</h3>
+                                    <h3>ðŸŽ¨ Redaction Settings</h3>
                                     <div class="select-group">
                                         <label for="redactColor">Bake Color</label>
                                         <select id="redactColor" class="select-redact">
-                                            <option value="#000000">Solid Black (⬛ Legal Redact)</option>
-                                            <option value="#ffffff">Solid White (⬜ Clean Whiteout)</option>
+                                            <option value="#000000">Solid Black (â¬› Legal Redact)</option>
+                                            <option value="#ffffff">Solid White (â¬œ Clean Whiteout)</option>
                                         </select>
                                     </div>
                                     
                                     <div class="sidebar-actions-row">
-                                        <button id="drawModeBtn" class="btn-sidebar-secondary">⬜ Draw Custom Box</button>
+                                        <button id="drawModeBtn" class="btn-sidebar-secondary">â¬œ Draw Custom Box</button>
                                         <button id="clearAllBtn" class="btn-sidebar-secondary btn-danger">Clear All</button>
                                     </div>
                                 </div>
 
                                 <div class="sidebar-section scrollable-list-section">
                                     <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
-                                        <h3 style="margin-bottom:0;">📋 Sensitive Entities</h3>
+                                        <h3 style="margin-bottom:0;">ðŸ“‹ Sensitive Entities</h3>
                                         <button id="selectAllBtn" class="btn-link-action">Scan / Add All</button>
                                     </div>
                                     <div class="pii-results-list" id="piiResultsList">
@@ -708,7 +708,7 @@
             <li>&#10003; Bank account numbers & routing numbers</li><li>&#10003; Social Security Numbers (SSN) & Tax IDs</li><li>&#10003; Home addresses, phone numbers & personal emails</li><li>&#10003; Individual private transactions before proof-of-funds submission</li>
         </ul>
         <h2 style="font-size:1.45rem;color:#0f172a;margin-bottom:16px;padding-top:16px;border-top:1px solid #e2e8f0;">Frequently Asked Questions</h2>
-        <div style="margin-bottom:16px;"><h3 style="font-size:1.05rem;color:#0f172a;margin-bottom:4px;">Is the redaction permanent or just a black box on top?</h3><p style="color:#475569;font-size:0.95rem;line-height:1.6;">PDFjin permanently masks the underlying text/region in the exported PDF so recipients cannot copy-paste or uncover your hidden account numbers.</p></div><div style="margin-bottom:16px;"><h3 style="font-size:1.05rem;color:#0f172a;margin-bottom:4px;">Why redact a bank statement before sending to a landlord?</h3><p style="color:#475569;font-size:0.95rem;line-height:1.6;">Landlords and rental agencies usually only need proof of income or balance—not your full account number, routing number, or unrelated personal purchases.</p></div><div style="margin-bottom:16px;"><h3 style="font-size:1.05rem;color:#0f172a;margin-bottom:4px;">Can I manually redact specific transactions too?</h3><p style="color:#475569;font-size:0.95rem;line-height:1.6;">Yes. After AI auto-detects PII like account numbers, emails, and SSNs, you can also search or manually draw boxes over any transaction line.</p></div>
+        <div style="margin-bottom:16px;"><h3 style="font-size:1.05rem;color:#0f172a;margin-bottom:4px;">Is the redaction permanent or just a black box on top?</h3><p style="color:#475569;font-size:0.95rem;line-height:1.6;">PDFjin permanently masks the underlying text/region in the exported PDF so recipients cannot copy-paste or uncover your hidden account numbers.</p></div><div style="margin-bottom:16px;"><h3 style="font-size:1.05rem;color:#0f172a;margin-bottom:4px;">Why redact a bank statement before sending to a landlord?</h3><p style="color:#475569;font-size:0.95rem;line-height:1.6;">Landlords and rental agencies usually only need proof of income or balanceâ€”not your full account number, routing number, or unrelated personal purchases.</p></div><div style="margin-bottom:16px;"><h3 style="font-size:1.05rem;color:#0f172a;margin-bottom:4px;">Can I manually redact specific transactions too?</h3><p style="color:#475569;font-size:0.95rem;line-height:1.6;">Yes. After AI auto-detects PII like account numbers, emails, and SSNs, you can also search or manually draw boxes over any transaction line.</p></div>
         <div style="margin-top:24px;padding-top:16px;border-top:1px solid #e2e8f0;font-size:0.9rem;color:#475569;">
             Explore more AI PDF workflows:
             <a href="ai-lease-agreement-reviewer.html" style="color:#4f46e5;margin-right:12px;">Lease Reviewer</a>
@@ -768,7 +768,7 @@
                 <h4>Company</h4>
                 <ul>
                     <li><a href="../about.html">About Us</a></li>
-                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="/guides/">Guides</a></li><li><a href="blog.html">Blog</a></li>
                     <li><a href="api-docs.html">API Docs</a></li>
                     <li><a href="../privacy.html">Privacy Policy</a></li>
                 </ul>
