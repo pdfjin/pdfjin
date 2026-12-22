@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>PDFjin | How to convert presentation slides into compact handout PDFs with notes</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../css/style.css">
+    <link rel="stylesheet" href="../../css/tool-page.css">
+    <link rel="stylesheet" href="../../css/blog.css">
+    <script>
+        (function () {
+            const targetApi = "https://pdfjin-api-97530578628.us-central1.run.app";
+            window.PDFJIN_API_URL = targetApi;
+            try {
+                const config = JSON.parse(localStorage.getItem('adminApiConfig') || '{}');
+                if (config.apiUrl && (config.apiUrl.includes('97530578628') || config.apiUrl.includes('asia-southeast1'))) {
+                    config.apiUrl = targetApi;
+                    localStorage.setItem('adminApiConfig', JSON.stringify(config));
+                }
+            } catch(e) {}
+            const logged = localStorage.getItem('isLoggedIn') === 'true' || sessionStorage.getItem('isLoggedIn') === 'true';
+            if (logged) {
+                document.documentElement.classList.add('is-logged-in');
+                window.isUserLoggedIn = true;
+            }
+        })();
+    </script>
+    <link rel="canonical" href="https://pdfjin.com/pages/blog/how-to-convert-presentation-slides-into-compact-handout-pdfs-with-notes-guide.html" />
+    <meta name="description" content="To convert presentation slides into compact handout PDFs that include your speaker notes, the most effective method involves leveraging the &quot;Print&quot;..." />
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="How to convert presentation slides into compact handout PDFs with notes | PDFjin" />
+    <meta property="og:description" content="To convert presentation slides into compact handout PDFs that include your speaker notes, the most effective method involves leveraging the &quot;Print&quot;..." />
+    <meta property="og:image" content="https://pdfjin.com/assets/blog/hero/hero_how-to-convert-presentation-slides-into-compact-handout-pdfs-with-notes-guide.png" />
+    <meta property="og:url" content="https://pdfjin.com/pages/blog/how-to-convert-presentation-slides-into-compact-handout-pdfs-with-notes-guide.html" />
+    <meta property="og:site_name" content="PDFjin" />
+    
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="How to convert presentation slides into compact handout PDFs with notes | PDFjin" />
+    <meta name="twitter:description" content="To convert presentation slides into compact handout PDFs that include your speaker notes, the most effective method involves leveraging the &quot;Print&quot;..." />
+    <meta name="twitter:image" content="https://pdfjin.com/assets/blog/hero/hero_how-to-convert-presentation-slides-into-compact-handout-pdfs-with-notes-guide.png" />
+
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "How to convert presentation slides into compact handout PDFs with notes",
+  "description": "To convert presentation slides into compact handout PDFs that include your speaker notes, the most effective method involves leveraging the \"Print\"...",
+  "image": "https://pdfjin.com/assets/blog/hero/hero_how-to-convert-presentation-slides-into-compact-handout-pdfs-with-notes-guide.png",
+  "datePublished": "2026-10-09",
+  "author": {
+    "@type": "Organization",
+    "name": "PDFjin Content Team"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "PDFjin",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://pdfjin.com/assets/brand/og-main.png"
+    }
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://pdfjin.com/pages/blog/how-to-convert-presentation-slides-into-compact-handout-pdfs-with-notes-guide.html"
+  }
+}
+  </script>
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-G4FR9CKVZ0"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-G4FR9CKVZ0');
+      gtag('config', 'AW-18124600701');
+    </script>
+
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4117768235037658" crossorigin="anonymous"></script>
+</head>
+
+<body class="blog-pos-page">
+
+    <!-- NAVIGATION -->
+    <nav class="navbar scrolled" role="navigation" aria-label="Main navigation">
+        <a href="/" class="nav-logo" aria-label="PDFjin Home">
+            <div class="logo-icon" aria-hidden="true">&#128196;</div>
+            PDF<span>jin</span>
+        </a>
+
+        <ul class="nav-links" id="navMenu">
+            <li><a href="/#services">Tools</a></li>
+            <li><a href="../blog.html">Blog</a></li>
+            <li><a href="../../index.html#how-it-works">How It Works</a></li>
+            <li><a href="/#features">Features</a></li>
+            <li><a href="/#pricing">Pricing</a></li>
+            <li><a href="../api-docs.html">API Docs</a></li>
+            <li class="guest-only"><a href="../auth.html">Sign In</a></li>
+            <li class="user-only">
+                <div class="nav-user-wrapper">
+                    <a href="../dashboard.html" class="user-profile-btn" title="Go to Dashboard">
+                        <span class="user-bubble" id="navUserBubble">U</span>
+                        <span class="user-status-dot"></span>
+                    </a>
+                    <a href="#" class="logout-link-simple" id="navLogout">Logout</a>
+                </div>
+            </li>
+            <li><a href="/#services" class="nav-cta" id="mainCTA">Get Started Free &rarr;</a></li>
+        </ul>
+
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+
+    <main class="blog-pos-wrapper">
+        <header class="blog-pos-header">
+            <span class="category-badge">Tutorial</span>
+            <h1>How to convert presentation slides into compact handout PDFs with notes</h1>
+            <div class="blog-pos-meta">
+                <span>By PDFjin Content Team</span>
+                <span class="meta-divider">&bull;</span>
+                <span>Oct 09, 2026</span>
+                <span class="meta-divider">&bull;</span>
+                <span>6 min read</span>
+            </div>
+        
+            <div class="post-action-bar">
+                <span class="share-label">Share:</span>
+                <a href="#" class="action-icon-link facebook" aria-label="Share on Facebook" onclick="window.open('https://www.facebook.com/sharer/sharer.php?u=' + encodeURIComponent(window.location.href), '_blank'); return false;">
+                    <svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+                </a>
+                <a href="#" class="action-icon-link twitter" aria-label="Share on X" onclick="window.open('https://twitter.com/intent/tweet?url=' + encodeURIComponent(window.location.href) + '&text=' + encodeURIComponent(document.title), '_blank'); return false;">
+                    <svg viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"></path></svg>
+                </a>
+                <a href="#" class="action-icon-link linkedin" aria-label="Share on LinkedIn" onclick="window.open('https://www.linkedin.com/sharing/share-offsite/?url=' + encodeURIComponent(window.location.href), '_blank'); return false;">
+                    <svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                </a>
+                <a href="#" class="action-icon-link whatsapp" aria-label="Share on WhatsApp" onclick="window.open('https://api.whatsapp.com/send?text=' + encodeURIComponent(document.title + ' ' + window.location.href), '_blank'); return false;">
+                    <svg viewBox="0 0 24 24"><path d="M20.52 3.449A11.91 11.91 0 0 0 12 .002a11.96 11.96 0 0 0-10.22 17.84L.27 24l6.3-1.654A11.91 11.91 0 0 0 12 23.948a11.96 11.96 0 0 0 11.99-12c.002-3.197-1.24-6.205-3.47-8.499zM12 21.94c-2.58 0-5.11-1.04-6.95-2.88l-4.42 1.16 1.18-4.3C.44 14.12-.03 12.08.03 9.97.13 4.54 4.63.15 10.06.02a12.03 12.03 0 0 1 3.52 23.9z"></path><path d="M16.81 14.61c-.39-.2-2.31-1.14-2.67-1.27-.36-.13-.62-.2-.88.2-.26.39-1.01 1.27-1.24 1.53-.23.26-.47.3-.86.1-.39-.2-1.65-.61-3.14-1.95-1.16-1.04-1.94-2.33-2.17-2.73-.23-.39-.02-.6.18-.8.19-.19.39-.46.59-.69.19-.23.26-.39.39-.65.13-.26.06-.5-.03-.7-.1-.2-.88-2.12-1.21-2.9-.32-.76-.64-.66-.88-.67-.23-.01-.5-.01-.76-.01-.26 0-.69.1-1.05.49-.36.39-1.37 1.34-1.37 3.27 0 1.93 1.41 3.8 1.6 4.06.2.26 2.76 4.22 6.69 5.92.94.41 1.67.65 2.24.83.94.3 1.79.26 2.47.16.76-.11 2.31-.95 2.64-1.86.33-.91.33-1.69.23-1.86-.1-.17-.36-.27-.75-.47z"></path></svg>
+                </a>
+                <a href="#" class="action-icon-link instagram" aria-label="Copy link for Instagram" onclick="copyBlogLink(); return false;">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                </a>
+                <a href="#" class="action-icon-link tiktok" aria-label="Copy link for TikTok" onclick="copyBlogLink(); return false;">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 0h1.98c.144.715.54 1.617 1.235 2.512C12.895 3.389 13.797 4 15 4v2c-1.753 0-3.07-.814-4-1.829V11a5 5 0 1 1-5-5v2a3 3 0 1 0 3 3V0Z"></path></svg>
+                </a>
+            </div>
+        </header>
+
+        <div class="blog-pos-hero-image">
+            <img src="/assets/blog/hero/hero_how-to-convert-presentation-slides-into-compact-handout-pdfs-with-notes-guide.png" alt="Excel to PDF Illustration">
+        </div>
+
+        <section class="blog-pos-content">
+To convert presentation slides into compact handout PDFs that include your speaker notes, the most effective method involves leveraging the "Print" functionality within Microsoft PowerPoint. This approach allows you to precisely control the layout, incorporate notes, and optimize the file size, rather than simply using a "Save As PDF" option.
+
+<h2>Leveraging PowerPoint's Print Options</h2>
+<p>PowerPoint's integrated print dialog provides comprehensive control over how your presentation is transformed into a PDF. Mastering these settings is critical for producing a handout that is both informative with notes and compact in size.</p>
+
+<h3>Step by Step Guide</h3>
+<ol>
+    <li><strong>Open Your Presentation:</strong> Begin by opening your PowerPoint file (.pptx) in Microsoft PowerPoint.</li>
+    <li><strong>Access Print Settings:</strong> Navigate to <strong>File > Print</strong>. This opens the print configuration pane.</li>
+    <li><strong>Select "Notes Pages" for Full Notes:</strong>
+        <ul>
+            <li>Within the "Settings" section, locate the dropdown menu that typically defaults to "Full Page Slides."</li>
+            <li>Change this setting to <strong>"Notes Pages."</strong> This option renders one slide per page with all associated speaker notes displayed directly below it. It is ideal when your audience requires access to your detailed commentary.</li>
+        </ul>
+    </li>
+    <li><strong>Select "Handouts" for Compactness with Note Lines:</strong>
+        <ul>
+            <li>As an alternative, choose <strong>"Handouts."</strong> This layout allows you to specify the number of slides per page (e.g., 2, 3, 4, 6, 9).</li>
+            <li>For handouts designed for attendee note-taking, select <strong>"3 Slides."</strong> This configuration places three slides on the left side of the page, with ruled lines adjacent to each slide for manual notes. Your original speaker notes will not be included with this option; it's for audience interaction.</li>
+        </ul>
+    </li>
+    <li><strong>Choose Your PDF Printer:</strong>
+        <ul>
+            <li>Under the "Printer" selection, choose <strong>"Microsoft Print to PDF"</strong> (for Windows users) or a comparable virtual PDF printer (e.g., Adobe PDF, the built-in PDF option on macOS). This redirects the print output to a digital PDF file.</li>
+        </ul>
+    </li>
+    <li><strong>Review and Print:</strong>
+        <ul>
+            <li>Thoroughly review the print preview to confirm the layout and inclusion of notes meet your requirements.</li>
+            <li>Click <strong>"Print"</strong> to generate and save your new compact PDF handout.</li>
+        </ul>
+    </li>
+</ol>
+
+<h3>Ensuring PDF Compactness and Quality</h3>
+<p>Beyond the print settings, additional considerations can further reduce the PDF file size without compromising readability.</p>
+<ul>
+    <li><strong>Image Compression:</strong> Prior to saving, consider compressing images directly within PowerPoint (via File > Info > Compress Media). Reducing the original image sizes directly impacts the final PDF's footprint.</li>
+    <li><strong>Print Quality Settings:</strong> If your chosen PDF printer offers quality options, selecting "Standard" or "Minimum Size" instead of "High Quality" can significantly decrease the file size, particularly in presentations with numerous embedded images.</li>
+    <li><strong>Post Conversion Compression:</strong> Should the resulting PDF still be larger than desired, specialized online utilities can efficiently <a href="https://pdfjin.com/pages/compress-pdf.html" style="text-decoration: underline;">compress the PDF file</a> further, often with minimal perceivable quality loss for text and standard graphics.</li>
+</ul>
+
+<h2>Key Print Settings Summary</h2>
+<table>
+    <tr>
+        <td><strong>Print What Option</strong></td>
+        <td><strong>Description</strong></td>
+        <td><strong>Includes Speaker Notes</strong></td>
+        <td><strong>Compactness</strong></td>
+        <td><strong>Ideal Use Case</strong></td>
+    </tr>
+    <tr>
+        <td><strong>Notes Pages</strong></td>
+        <td>One slide per page with speaker notes below.</td>
+        <td>Yes</td>
+        <td>Moderate</td>
+        <td>Detailed instructor handouts, comprehensive study guides.</td>
+    </tr>
+    <tr>
+        <td><strong>Handouts (3 Slides)</strong></td>
+        <td>Three slides per page with lines for attendee notes.</td>
+        <td>No</td>
+        <td>High</td>
+        <td>Audience handouts encouraging note-taking during a presentation.</td>
+    </tr>
+    <tr>
+        <td><strong>Full Page Slides</strong></td>
+        <td>One slide per page, no notes.</td>
+        <td>No</td>
+        <td>Low (large file size)</td>
+        <td>Reviewing slides only, not for handouts with additional content.</td>
+    </tr>
+</table>
+<p>Converting a PowerPoint file to PDF with specific print layouts is a powerful way to distribute presentation content effectively. For quick conversions or if you need to <a href="https://pdfjin.com/pages/powerpoint-to-pdf.html" style="text-decoration: underline;">convert PowerPoint presentations to PDF</a> without local software, online tools provide a convenient and efficient solution.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="related-posts-container" style="margin-top: 40px; padding-top: 20px; border-top: 1px solid #eaeaea;">
+    <h3>Related Articles</h3>
+    <ul style="list-style: none; padding: 0; line-height: 1.8;">
+        <li style="margin-bottom: 10px;">&rarr; <a href="translate-scanned-foreign-language-pdf-while-preserving-original-layout-guide.html" style="color: var(--primary); font-weight: 500; text-decoration: none;">Translate scanned foreign language PDF while preserving original layout</a></li>
+        <li style="margin-bottom: 10px;">&rarr; <a href="why-your-pdf-looks-different-when-printed-and-how-to-fix-it-guide.html" style="color: var(--primary); font-weight: 500; text-decoration: none;">Why your PDF looks different when printed and how to fix it</a></li>
+        <li style="margin-bottom: 10px;">&rarr; <a href="securing-your-digital-footprint-advanced-pdf-encryption-and-access-control-strategies-guide.html" style="color: var(--primary); font-weight: 500; text-decoration: none;">Securing Your Digital Footprint Advanced PDF Encryption and Access Control Strategies</a></li>
+        <li style="margin-bottom: 10px;">&rarr; <a href="verify-the-integrity-of-a-digitally-signed-pdf-invoice-guide.html" style="color: var(--primary); font-weight: 500; text-decoration: none;">Verify the integrity of a digitally signed PDF invoice</a></li>
+        <li style="margin-bottom: 10px;">&rarr; <a href="how-to-summarize-500-page-regulatory-compliance-documents-with-local-ai-guide.html" style="color: var(--primary); font-weight: 500; text-decoration: none;">How to summarize 500-page regulatory compliance documents with local AI</a></li>
+        <li style="margin-bottom: 10px;">&rarr; <a href="how-to-align-and-distribute-text-boxes-in-a-pdf-editor-guide.html" style="color: var(--primary); font-weight: 500; text-decoration: none;">How to align and distribute text boxes in a PDF editor</a></li>
+        <li style="margin-bottom: 10px;">&rarr; <a href="how-to-sign-pdfs-with-digital-certificate-signatures-on-windows-and-mac-guide.html" style="color: var(--primary); font-weight: 500; text-decoration: none;">How to sign PDFs with digital certificate signatures on Windows and Mac</a></li>
+        <li style="margin-bottom: 10px;">&rarr; <a href="ultimate-guide-to-organizing-pdf-pages-in-the-browser-guide.html" style="color: var(--primary); font-weight: 500; text-decoration: none;">Ultimate guide to organizing PDF pages in the browser</a></li>
+        <li style="margin-bottom: 10px;">&rarr; <a href="how-to-extract-tables-with-merged-cells-from-pdf-to-excel-without-formula-errors-guide.html" style="color: var(--primary); font-weight: 500; text-decoration: none;">How to extract tables with merged cells from PDF to Excel without formula errors</a></li>
+        <li style="margin-bottom: 10px;">&rarr; <a href="how-to-safely-compress-pdf-files-for-email-without-losing-quality-guide.html" style="color: var(--primary); font-weight: 500; text-decoration: none;">How to safely compress PDF files for email without losing quality</a></li>
+    </ul>
+</div>
+</section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="/" class="nav-logo" style="display:inline-flex;">
+                    <div class="logo-icon">&#128196;</div>
+                    PDF<span>jin</span>
+                </a>
+                <p>The complete PDF toolkit built on open-source technology.</p>
+                <div class="footer-social">
+                    <a href="#" class="action-icon-link" aria-label="X">&#120143;</a>
+                    <a href="#" class="action-icon-link" aria-label="GitHub">&#8997;</a>
+                    <a href="#" class="action-icon-link" aria-label="LinkedIn">in</a>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h4>Convert</h4>
+                <ul>
+                    <li><a href="../pdf-to-word.html">PDF to Word</a></li>
+                    <li><a href="../word-to-pdf.html">Word to PDF</a></li>
+                    <li><a href="../pdf-to-jpg.html">PDF to JPG</a></li>
+                    <li><a href="../jpg-to-pdf.html">JPG to PDF</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Tools</h4>
+                <ul>
+                    <li><a href="../merge-pdf.html">Merge PDF</a></li>
+                    <li><a href="../split-pdf.html">Split PDF</a></li>
+                    <li><a href="../compress-pdf.html">Compress PDF</a></li>
+                    <li><a href="../sign-pdf.html">Sign PDF</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>AI Studio</h4>
+                <ul>
+                    <li><a href="../ai-pdf-chat.html">AI Chat</a></li>
+                    <li><a href="../ai-pdf-extraction.html">AI Extract</a></li>
+                    <li><a href="../ai-smart-rewrite.html">AI Rewrite</a></li>
+                    <li><a href="../ai-audio-overview.html">Audio Overview</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="../../about.html">About Us</a></li>
+                    <li><a href="../blog.html">Blog</a></li>
+                    <li><a href="../api-docs.html">API Docs</a></li>
+                    <li><a href="../../privacy.html">Privacy Policy</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <span>&copy; 2026 PDFjin. <a href="../../privacy.html" style="color: inherit; text-decoration: underline;">Privacy Policy</a> | <a href="../../terms.html" style="color: inherit; text-decoration: underline;">Terms</a> | <a href="../../contact.html" style="color: inherit; text-decoration: underline;">Contact</a></span>
+            <span>Made with &hearts; using open-source tools &middot; Hosted on <a href="https://cloud.google.com" target="_blank" rel="noopener">Google Cloud</a></span>
+        </div>
+    </footer>
+
+    <script src="../../js/main.js?v=3.3"></script>
+
+    <div id="toast-container"></div>
+    <script>
+        function copyBlogLink() {
+            navigator.clipboard.writeText(window.location.href).then(function() {
+                showToast("Link copied to clipboard!");
+            });
+        }
+        function showToast(message) {
+            const container = document.getElementById("toast-container");
+            const toast = document.createElement("div");
+            toast.className = "toast";
+            toast.innerHTML = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg> ${message}`;
+            container.appendChild(toast);
+            
+            // Trigger reflow
+            void toast.offsetWidth;
+            toast.classList.add("show");
+            
+            setTimeout(() => {
+                toast.classList.remove("show");
+                setTimeout(() => toast.remove(), 400);
+            }, 3000);
+        }
+    </script>
+</body>
+
+</html>
