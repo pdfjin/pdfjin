@@ -1,9 +1,11 @@
 import os
+import subprocess
 from datetime import datetime
 
 # Configuration
 BASE_URL = "https://pdfjin.com"
-FRONTEND_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "frontend")
+REPO_ROOT = os.path.dirname(os.path.abspath(__file__))
+FRONTEND_DIR = os.path.join(REPO_ROOT, "frontend")
 OUTPUT_FILE = os.path.join(FRONTEND_DIR, "sitemap.xml")
 BLOG_OUTPUT_FILE = os.path.join(FRONTEND_DIR, "sitemap-blog.xml")
 
@@ -28,10 +30,21 @@ def generate_sitemaps():
     print(f"Starting sitemaps generation for {BASE_URL}...")
     
     urls = []
-    blog_urls = []
     today = datetime.now().strftime("%Y-%m-%d")
     
     def get_file_date(file_path):
+        # Use real git commit date so CI/CD checkouts never fake daily lastmod updates
+        try:
+            rel = os.path.relpath(file_path, REPO_ROOT)
+            res = subprocess.run(
+                ["git", "log", "-1", "--format=%cs", "--", rel],
+                cwd=REPO_ROOT, capture_output=True, text=True, timeout=5
+            )
+            date_str = res.stdout.strip()
+            if date_str:
+                return date_str
+        except Exception:
+            pass
         if os.path.exists(file_path):
             mtime = os.path.getmtime(file_path)
             return datetime.fromtimestamp(mtime).strftime("%Y-%m-%d")
@@ -73,17 +86,7 @@ def generate_sitemaps():
                     "priority": priority
                 })
 
-    # 4. Scan Blog posts
-    blog_dir = os.path.join(pages_dir, "blog")
-    if os.path.exists(blog_dir):
-        for file in os.listdir(blog_dir):
-            if file.endswith(".html"):
-                file_path = os.path.join(blog_dir, file)
-                blog_urls.append({
-                    "loc": f"{BASE_URL}/pages/blog/{file}",
-                    "lastmod": get_file_date(file_path),
-                    "priority": "0.8"
-                })
+    # 4. Auto-generated AI blog posts are intentionally excluded from sitemap (noindex, follow)
 
     # 5. Scan FAQ pages
     faq_dir = os.path.join(FRONTEND_DIR, "faq")
@@ -138,10 +141,6 @@ def generate_sitemaps():
 
     # Generate main sitemap
     build_xml(urls, OUTPUT_FILE)
-    
-    # Generate blog sitemap
-    if blog_urls:
-        build_xml(blog_urls, BLOG_OUTPUT_FILE)
 
 if __name__ == "__main__":
     generate_sitemaps()

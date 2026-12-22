@@ -11,7 +11,7 @@ from contextlib import asynccontextmanager
 
 from fastapi import FastAPI, File, UploadFile, HTTPException, Depends, Form, Response, Request
 from fastapi.middleware.cors import CORSMiddleware
-from fastapi.responses import StreamingResponse, FileResponse, JSONResponse
+from fastapi.responses import StreamingResponse, FileResponse, JSONResponse, RedirectResponse
 from fastapi.security import HTTPBearer, HTTPAuthorizationCredentials
 import hashlib
 from fastapi.staticfiles import StaticFiles
@@ -59,6 +59,14 @@ rate_limit_store: Dict[str, Dict] = {} # Fallback for IPs
 
 @app.middleware("http")
 async def unified_middleware(request: Request, call_next):
+    # Canonical host redirect: www.pdfjin.com -> pdfjin.com (301 Permanent)
+    host = (request.headers.get("host") or "").lower()
+    if host.startswith("www.pdfjin.com"):
+        target_url = f"https://pdfjin.com{request.url.path}"
+        if request.url.query:
+            target_url += f"?{request.url.query}"
+        return RedirectResponse(url=target_url, status_code=301)
+
     origin = request.headers.get("origin")
     # Robust origin matching for all pdfjin.com variants and local dev
     allowed_origins = ["https://pdfjin.com", "https://www.pdfjin.com", "http://localhost:3000", "http://localhost:5000", "http://localhost:8080"]
