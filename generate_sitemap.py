@@ -7,11 +7,11 @@ BASE_URL = "https://pdfjin.com"
 REPO_ROOT = os.path.dirname(os.path.abspath(__file__))
 FRONTEND_DIR = os.path.join(REPO_ROOT, "frontend")
 OUTPUT_FILE = os.path.join(FRONTEND_DIR, "sitemap.xml")
-BLOG_OUTPUT_FILE = os.path.join(FRONTEND_DIR, "sitemap-blog.xml")
 
 # Pages to exclude from sitemap
 EXCLUDE_PAGES = [
     "auth.html",
+    "blog.html",
     "dashboard.html",
     "dashboard-v2.html",
     "register.html",
@@ -75,9 +75,6 @@ def generate_sitemaps():
                 priority = "0.9"
                 if file.startswith("ai-"):
                     priority = "1.0"
-                if file == "blog.html":
-                    # Let's put blog.html in the blog sitemap instead, or keep it in both/either. Let's keep in main.
-                    pass
                 
                 file_path = os.path.join(pages_dir, file)
                 urls.append({

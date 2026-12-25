@@ -11,7 +11,7 @@ from contextlib import asynccontextmanager
 
 from fastapi import FastAPI, File, UploadFile, HTTPException, Depends, Form, Response, Request
 from fastapi.middleware.cors import CORSMiddleware
-from fastapi.responses import StreamingResponse, FileResponse, JSONResponse, RedirectResponse
+from fastapi.responses import StreamingResponse, FileResponse, JSONResponse, RedirectResponse, HTMLResponse
 from fastapi.security import HTTPBearer, HTTPAuthorizationCredentials
 import hashlib
 from fastapi.staticfiles import StaticFiles
@@ -353,6 +353,29 @@ async def admin_cleanup(admin_key: str = Form(...)):
     return {"status": "success", "cleaned": cleaned}
 
 # ─── CLEAN URLS & FRONTEND ROUTES ─────────────────────────────
+@app.get("/pages/blog.html", include_in_schema=False)
+@app.get("/pages/blog", include_in_schema=False)
+@app.get("/pages/blog/", include_in_schema=False)
+async def redirect_retired_blog_index():
+    return RedirectResponse(url="/guides/", status_code=301)
+
+@app.get("/pages/blog/{rest_of_path:path}", include_in_schema=False)
+async def retired_blog_post_gone(rest_of_path: str):
+    return HTMLResponse(
+        content=(
+            "<!DOCTYPE html><html lang='en'><head><meta charset='UTF-8'>"
+            "<meta name='robots' content='noindex'>"
+            "<title>410 Gone - PDFjin</title></head>"
+            "<body style='font-family:system-ui,sans-serif;max-width:600px;margin:80px auto;padding:0 20px;color:#1e293b;'>"
+            "<h1>This page has been permanently removed</h1>"
+            "<p>Our legacy blog has been retired. Explore our step-by-step tool tutorials in "
+            "<a href='/guides/' style='color:#4f46e5;'>PDFjin Guides</a>.</p>"
+            "</body></html>"
+        ),
+        status_code=410,
+        headers={"X-Robots-Tag": "noindex"},
+    )
+
 @app.get("/pages/{page_name}")
 async def serve_clean_page(page_name: str):
     # Support extensionless URLs like /pages/admin -> /pages/admin.html
@@ -437,7 +460,7 @@ async def redirect_leaked_local_paths(rest_of_path: str):
 @app.get("/{year:int}/{month:int}/{rest_of_path:path}", include_in_schema=False)
 async def redirect_wordpress_posts(year: int, month: int, rest_of_path: str):
     if 2000 <= year <= 2030 and 1 <= month <= 12:
-        return RedirectResponse(url="/pages/blog.html", status_code=301)
+        return RedirectResponse(url="/guides/", status_code=301)
     raise HTTPException(status_code=404)
 
 # ─── SERVE FRONTEND ───────────────────────────────────────────

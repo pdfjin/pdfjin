@@ -63,11 +63,8 @@ def submit_to_indexnow(urls):
 
 if __name__ == "__main__":
     sitemap_file = os.path.join("frontend", "sitemap.xml")
-    blog_sitemap_file = os.path.join("frontend", "sitemap-blog.xml")
     
-    all_urls = []
-    all_urls.extend(get_urls_from_sitemap(sitemap_file))
-    all_urls.extend(get_urls_from_sitemap(blog_sitemap_file))
+    all_urls = get_urls_from_sitemap(sitemap_file)
     
     if all_urls:
         submit_to_indexnow(all_urls)
